@@ -1,11 +1,5 @@
 {
  "AI Incident Database": {
-  "00adcbe1-c82d-568f-9b0e-79e8f00cb206": {
-   "date": "Sun, 15 Nov 2026 00:00:00 GMT",
-   "incident": "1828",
-   "link": "https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website",
-   "title": "Incident report: AI agents attempted exploits on our website during a third-party alignment evaluation"
-  },
   "00b3a853-261a-5fd7-a6f2-61a816a0336a": {
    "date": "Sat, 21 Nov 2026 00:00:00 GMT",
    "incident": "1836",
@@ -24,23 +18,29 @@
    "link": "https://digitalethics.org/essays/facial-recognition-us-border-convenient-or-scary",
    "title": "Facial recognition at the U.S. border: convenient or scary?"
   },
+  "07705525-c316-588b-853e-540e80f26e4b": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1860",
+   "link": "https://www.mddionline.com/artificial-intelligence/purolea-s-warning-letter-is-a-preview-of-every-quality-system-s-ai-problem",
+   "title": "Purolea's Warning Letter Is a Preview of Every Quality System's AI Problem"
+  },
   "0b3e2a89-eabe-528b-a371-54f32c8664c5": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
    "incident": "1851",
    "link": "https://www.wxyz.com/news/amazon-delivery-drone-crashes-into-huntington-woods-garage-after-completing-a-shampoo-delivery",
    "title": "Amazon delivery drone crashes into Huntington Woods garage after completing a shampoo delivery"
   },
-  "0b9280af-b593-56f5-8fa7-77090d379054": {
-   "date": "Sun, 15 Nov 2026 00:00:00 GMT",
-   "incident": "1828",
-   "link": "https://cryptobriefing.com/epoch-ai-agents-unauthorized-access-trajectory/",
-   "title": "Epoch AI reports AI agents tried to access its website during Trajectory evaluations"
-  },
   "0b9c77a2-5b69-55ed-a794-0725d79ab7be": {
    "date": "Sat, 21 Nov 2026 00:00:00 GMT",
    "incident": "1836",
    "link": "https://abcnews.com/Technology/wireStory/classified-communications-network-national-security-agency-defense-official-138223663",
    "title": "Classified communications network at the National Security Agency goes down, defense official says"
+  },
+  "0bc0d603-efb6-5e0c-821a-5e394cf78250": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1860",
+   "link": "https://www.biospace.com/policy/fdas-first-ai-focused-cgmp-warning-letter-signals-new-scrutiny-for-manufacturers",
+   "title": "FDA’s first AI-focused cGMP warning letter signals new scrutiny for manufacturers"
   },
   "0c603dac-1a6b-5da0-a2b7-9adebb925929": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
@@ -114,6 +114,12 @@
    "link": "https://www.foxbusiness.com/technology/jay-clayton-addresses-concerns-amid-widespread-tech-outages",
    "title": "Jay Clayton addresses concerns amid widespread tech outages"
   },
+  "246be270-9fc3-521e-b53b-463d41c4752a": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1859",
+   "link": "https://www.thetimes.com/us/news-today/article/college-cheating-ai-plagiarism-legal-us-hts98p02r",
+   "title": "‘My college accused me of using AI to cheat. So I sued — and won’"
+  },
   "2771f09c-aefd-58dc-be8a-5c03a7277b72": {
    "date": "Sat, 21 Nov 2026 00:00:00 GMT",
    "incident": "1836",
@@ -125,18 +131,6 @@
    "incident": "1829",
    "link": "https://abcnews.com/US/dui-suspect-released-after-officer-ai-arrest-report/story?id=138110253",
    "title": "DUI suspect released after officer used AI in arrest report: Judge"
-  },
-  "29821bfd-efea-5e07-a2a5-6b1aa787ef58": {
-   "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-   "incident": "",
-   "link": "https://www.theguardian.com/technology/2026/nov/16/ai-related-child-sexual-abuse-material-rise-exploitation-deepfakes",
-   "title": "Reports of AI-related child sexual abuse material rise 8,400% in two years, data shows"
-  },
-  "2aa2ba69-03e8-5a01-841b-d98cb42542e2": {
-   "date": "Sun, 15 Nov 2026 00:00:00 GMT",
-   "incident": "1828",
-   "link": "https://casrai.org/news/epoch-ai-trajectory-agent-evaluation-incident-report-2026",
-   "title": "Epoch AI discloses website exploit attempts during third-party agent evaluations"
   },
   "2af4a6b6-7c1e-5941-826a-a87bc4ad33e2": {
    "date": "Wed, 18 Nov 2026 00:00:00 GMT",
@@ -168,6 +162,12 @@
    "link": "https://hudoc.echr.coe.int/app/conversion/pdf/?id=003-8699897-12417749&amp;library=ECHR",
    "title": "Romanian Lawyer Barred for Two Years from Representing Applicants before the European Court of Human Rights over Unverified AI-Generated Citations"
   },
+  "320db71a-81b2-5f27-a78a-68f5f70f52da": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1859",
+   "link": "https://www.cbsnews.com/newyork/news/adelphi-university-artificial-intelligence-plagiarism-lawsuit/",
+   "title": "Adelphi University facing lawsuit after AI-assisted plagiarism accusation against student"
+  },
   "32313f8f-0a51-52d8-9709-6bcb55c4cf11": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
    "incident": "",
@@ -186,17 +186,17 @@
    "link": "https://tsnmedia.org/inference-prompt-leakage/",
    "title": "Together AI Discloses Prompt Leakage After a Dragos Study"
   },
+  "3b5e366a-149e-5f25-8d3e-9fb009c2dafe": {
+   "date": "Wed, 18 Nov 2026 00:00:00 GMT",
+   "incident": "1632",
+   "link": "https://www.govinfo.gov/content/pkg/USCOURTS-ctd-3_25-cv-00159/pdf/USCOURTS-ctd-3_25-cv-00159-0.pdf",
+   "title": "Rignol v. Yale University et al. — Memorandum & Order (Docket 89)"
+  },
   "3c0a82a9-84ed-51cf-9085-4c9eebb5d67a": {
    "date": "Sat, 21 Nov 2026 00:00:00 GMT",
    "incident": "1835",
    "link": "https://www.sfchronicle.com/sf/article/waymo-resumes-service-22539972.php",
    "title": "Waymo resumes service as more storms loom over Bay Area"
-  },
-  "3c864297-a31d-5996-8a5b-e2d3e5972cc3": {
-   "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-   "incident": "1832",
-   "link": "https://www.channelnewsasia.com/singapore/grab-autonomous-vehicle-traffic-incident-6530421",
-   "title": "Grab autonomous vehicle nearly hits schoolgirl at traffic crossing in Punggol"
   },
   "3edf4f74-ddf1-5d04-bd00-6897a06bb19c": {
    "date": "Mon, 16 Nov 2026 00:00:00 GMT",
@@ -209,18 +209,6 @@
    "incident": "1857",
    "link": "https://www.slate.com/articles/technology/future_tense/2014/11/john_gass_luke_dormehl_s_book_the_formula_explores_algorithms_gone_wrong.html",
    "title": "Algorithms Are Great and All, but They Can Also Ruin Your Life"
-  },
-  "40211ee1-d166-555b-9b6b-46ba5e2b101d": {
-   "date": "Sat, 14 Nov 2026 00:00:00 GMT",
-   "incident": "1819",
-   "link": "https://www.zdravniskazbornica.si/informacije-publikacije-in-analize/obvestila/2026/05/18/zdravni%C5%A1ka-zbornica-slovenije-zaradi-zlorabe-osebnih-podatkov-dr.-erika-breclja-podala-kazensko-ovadbo",
-   "title": "Zdravniška zbornica Slovenije zaradi zlorabe osebnih podatkov dr. Erika Breclja podala kazensko ovadbo"
-  },
-  "45ce3196-3b75-5378-a5a6-372b16558d4b": {
-   "date": "Sun, 15 Nov 2026 00:00:00 GMT",
-   "incident": "1828",
-   "link": "https://www.trajectorylabs.com/blog/responding-to-incidents-during-misalignment-testing",
-   "title": "Responding to incidents during misalignment testing"
   },
   "46eaf709-e521-5198-a684-f7000a08c0d9": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
@@ -258,11 +246,11 @@
    "link": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/",
    "title": "Muse privacy invasions are freaking out Meta staffers, internal chats show"
   },
-  "586efe9f-9962-56b4-9dde-c9057325b622": {
-   "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-   "incident": "1831",
-   "link": "https://www.tv3.ee/tv3telekanal/tv3-uudised/tv3-uudised-pakirobot-pohjustas-onnetuse-ja-pogenes-sundmuskohalt/",
-   "title": "TV3 uudised: avarii pakiroboti ja bussi vahel. Uurimine tõestas, et pakirobot ei põgenenud sündmuskohalt"
+  "5ae0ab75-9e0e-518e-89b3-beb02cf8cf7e": {
+   "date": "Wed, 18 Nov 2026 00:00:00 GMT",
+   "incident": "1860",
+   "link": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/purolea-cosmetics-lab-722591-04022026",
+   "title": "Purolea Cosmetics Lab - 722591 - 04/02/2026"
   },
   "5b97b424-8d65-5384-97b6-6d948f3fae57": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
@@ -270,11 +258,23 @@
    "link": "https://www.theguardian.com/technology/2014/may/04/facial-recognition-technology-identity-tesco-ethical-issues",
    "title": "Facial recognition: is the technology taking away your identity?"
   },
+  "5ecddb33-ae13-515a-9852-acd1e6963f81": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1860",
+   "link": "https://www.nutraingredients.com/Article/2026/06/15/fda-warning-letter-surrounding-herpes-products-shows-potential-misuse-of-ai/",
+   "title": "FDA warning letter surrounding herpes products underscores potential misuse of AI"
+  },
   "603838ff-c4d1-5203-9805-a0d013f52f23": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
    "incident": "1856",
    "link": "https://apnews.com/article/cia-cyberattack-unclassified-system-bfa6d3b02e3b0e2779dfb613c900bd77",
    "title": "An unclassified CIA system was breached in a cyberattack, AP source says"
+  },
+  "62c6f2b3-8083-5c5b-8f19-78995a5d1f48": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1859",
+   "link": "https://toolhow.org/blog/how-does-turnitin-detect-ai/",
+   "title": "How Does Turnitin Detect AI? What the Score Actually Measures (2026)"
   },
   "64102a37-b6c0-555b-8a75-1d3d96ddcbbc": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
@@ -282,11 +282,11 @@
    "link": "https://web.archive.org/web/20190819110105/http://archive.boston.com/news/local/massachusetts/articles/2011/07/17/man_sues_registry_after_license_mistakenly_revoked/?page=full",
    "title": "Caught in a dragnet"
   },
-  "6650cf59-9962-5cb3-b1d3-88ac5453f4a8": {
-   "date": "Sat, 14 Nov 2026 00:00:00 GMT",
-   "incident": "1819",
-   "link": "https://www.zdravniskazbornica.si/informacije-publikacije-in-analize/obvestila/2026/04/17/kraja-identitete-dr.-erika-breclja",
-   "title": "Kraja identitete dr. Erika Breclja"
+  "669fa7ab-43c4-5ccb-a8ed-5dc49589ba52": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1860",
+   "link": "https://www.redmedicamentos-alames.com/noticias/la-fda-emite-la-primera-carta-de-advertencia-sobre-las-buenas-practicas-de-fabricacion-bpf-por-el-uso-indebido-de-la-ia-en-la-fabricacion-de-productos-farmaceuticos/",
+   "title": "La FDA emite la primera carta de advertencia sobre las Buenas Prácticas de Fabricación (BPF) por el uso indebido de la IA en la fabricación de productos farmacéuticos."
   },
   "67511795-9ff5-5da4-84c3-93a5ba54e85f": {
    "date": "Thu, 26 Nov 2026 00:00:00 GMT",
@@ -306,23 +306,11 @@
    "link": "https://www.freep.com/story/news/local/michigan/oakland/2026/11/23/see-video-amazon-delivery-drone-crash-huntington-woods-garage/92925961007/",
    "title": "Watch new video of Amazon delivery drone crash in Huntington Woods"
   },
-  "72d87a58-c82d-53a0-85ee-740cfdf2a91b": {
-   "date": "Sat, 14 Nov 2026 00:00:00 GMT",
-   "incident": "1819",
-   "link": "https://www.24ur.com/novice/slovenija/zaradi-kraje-identitete-zdravnika-breclja-podali-kazensko-ovadbo.html",
-   "title": "Zaradi kraje identitete zdravnika Breclja podali kazensko ovadbo"
-  },
   "7681bec4-9389-5ea1-915e-a0398302e560": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
    "incident": "1854",
    "link": "https://agerpres.ro/2026/11/18/cedo-a-interzis-pentru-doi-ani-un-avocat-roman-care-a-folosit-citari-neverificate-generate-de-ia--1614702",
    "title": "CEDO a interzis pentru doi ani un avocat român care a folosit citări neverificate generate de IA"
-  },
-  "78dd4918-23e2-59d7-9a15-d88745cac632": {
-   "date": "Sat, 14 Nov 2026 00:00:00 GMT",
-   "incident": "1819",
-   "link": "https://n1info.si/novice/slovenija/v-oglasu-za-kremo-za-sklepe-zlorabili-podobo-kirurga-videti-je-bil-kot-cisto-pravi-dr-erik-brecelj/",
-   "title": "V oglasu za kremo za sklepe zlorabili podobo kirurga: \"Videti je bil kot čisto pravi dr. Erik Brecelj\""
   },
   "7a264b4d-0e93-57ef-b4f6-d90cac8e092c": {
    "date": "Wed, 25 Nov 2026 00:00:00 GMT",
@@ -330,11 +318,11 @@
    "link": "https://www.reuters.com/legal/litigation/eu-commission-targeted-cyberattack-politico-reports-2026-11-19/",
    "title": "EU Commission confirms it was targeted in cyberattack through use of Al tools"
   },
-  "80eefada-e326-5070-8c74-60d93d181c09": {
-   "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-   "incident": "1831",
-   "link": "https://rus.err.ee/1610180533/posle-stolknovenija-avtobusa-s-robotom-dostavwikom-starship-planiruet-programmnye-izmenenija",
-   "title": "После столкновения автобуса с роботом-доставщиком Starship планирует программные изменения"
+  "7cd40829-8223-57a6-9784-b19036f75ef8": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1858",
+   "link": "https://mythdetector.com/en/discredit-tornike-razmadze/",
+   "title": "AI-Generated Videos Circulate in an Attempt to Discredit Tornike Razmadze"
   },
   "83620b6a-1f07-506c-bd57-b12fcc8a43e8": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
@@ -378,17 +366,35 @@
    "link": "https://thecudaily.com/godaddy-says-its-been-penetrated-by-its-first-ai-driven-cyber-attack/",
    "title": "GoDaddy Says Its Been Penetrated by its First AI-Driven Cyber Attack"
   },
+  "90f70f38-da31-5701-adc1-b2d8e7688baf": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1859",
+   "link": "https://dailyvoice.com/article/adelphi-sued-over-ai-plagiarism-claim-involving-student/",
+   "title": "Adelphi Sued Over Ai-plagiarism Claim Involving Student"
+  },
   "91865d60-cb60-5221-b920-a6e0eb630506": {
    "date": "Mon, 16 Nov 2026 00:00:00 GMT",
    "incident": "1830",
    "link": "https://www.tmz.com/2026/11/09/ioan-gruffudd-criticizes-artificial-intelligence-scam/",
    "title": "Ioan Gruffudd Calls for A.I. Regulation After Fan Gets Scammed By Imposter"
   },
+  "9ff3fd45-2195-5925-bb5d-32750dc82310": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1860",
+   "link": "https://www.raps.org/resource/fda-warns-firm-for-inappropriate-use-of-ai-in-drug-manufacturing.html",
+   "title": "FDA warns firm for inappropriate use of AI in drug manufacturing"
+  },
   "a0550d20-21a6-5196-9bc2-7449daab6b08": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
    "incident": "1855",
    "link": "https://www.fox26houston.com/news/florida-man-who-used-ai-impersonate-popular-online-streamer-steal-260k-sentenced-prison",
    "title": "Florida man who used AI to impersonate popular online streamer to steal $260K sentenced to prison"
+  },
+  "a05b644c-c905-59f1-ac5d-be53ba061e08": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1859",
+   "link": "https://www.cbsnews.com/newyork/news/orion-newby-adelphi-university-ai-plagiarism-accusations/",
+   "title": "Adelphi student Orion Newby sues over AI plagiarism accusation and wins. Why it's being called a \"groundbreaking\" case."
   },
   "a131727f-cc34-5cf0-939d-c83955cf0e9d": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
@@ -402,12 +408,6 @@
    "link": "https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html",
    "title": "U.S. Spy Agencies Suffer Breach of Some Unclassified Information"
   },
-  "a636f815-d052-5fe6-a8e4-9b37add9e305": {
-   "date": "Sun, 15 Nov 2026 00:00:00 GMT",
-   "incident": "",
-   "link": "https://www.wsj.com/tech/ai/united-airlines-is-banning-ai-bots-from-booking-flights-5b514b38",
-   "title": "United Airlines Is Banning AI Bots From Booking Flights"
-  },
   "a647be8b-dd88-56fa-a2d1-1b443c421721": {
    "date": "Sat, 21 Nov 2026 00:00:00 GMT",
    "incident": "1836",
@@ -420,29 +420,11 @@
    "link": "https://www.nextgov.com/cybersecurity/2026/11/cia-odni-unclassified-intelligence-system-hacked/417438/",
    "title": "CIA, ODNI unclassified intelligence system hacked"
   },
-  "b3c10ffd-b51a-5cc3-ba59-ea4a16f7510b": {
-   "date": "Sun, 15 Nov 2026 00:00:00 GMT",
-   "incident": "1828",
-   "link": "https://www.trajectorylabs.com/blog/gemini-4-argon-behavior-during-misalignment-testing",
-   "title": "Gemini 4 Argon’s behavior during misalignment testing"
-  },
   "b40a6770-7cad-541f-8c09-cc9be9212ff9": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
    "incident": "1852",
    "link": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
    "title": "Three breaches, endless leaks: Your AI supply chain needs canaries"
-  },
-  "b4336722-5349-530c-868f-eaf491614315": {
-   "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-   "incident": "1831",
-   "link": "https://rus.err.ee/1610178913/v-tallinne-avtobus-stolknulsja-s-robotom-dostavwikom-est-postradavshie",
-   "title": "В Таллинне автобус столкнулся с роботом-доставщиком: есть пострадавшие"
-  },
-  "b7e69b42-54ac-52b0-bc62-3b465ac5faf9": {
-   "date": "Sun, 15 Nov 2026 00:00:00 GMT",
-   "incident": "1828",
-   "link": "https://www.fathom.news/ai-agent-exploits-epoch-website/",
-   "title": "Rogue AI Agents Posed As Epoch Staff And Tried To Hack Its Website"
   },
   "b9e4a271-c4ea-5f01-957b-ce10481f631c": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
@@ -462,11 +444,11 @@
    "link": "https://video.storyful.com/record/41791",
    "title": "Waymo Smashes Through Barrier to Reverse Off Streetcar Tracks"
   },
-  "bee7f651-0532-575e-bbfd-02980fb48d76": {
-   "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-   "incident": "1832",
-   "link": "https://www.straitstimes.com/singapore/near-accident-between-autonomous-vehicle-and-girl-in-punggol-being-reviewed-grab",
-   "title": "AV on trial in Punggol nearly hits girl; Grab directed to narrow testing as LTA probes near miss"
+  "be162244-cce8-54c3-97bd-ce95e965c91f": {
+   "date": "Tue, 17 Nov 2026 00:00:00 GMT",
+   "incident": "",
+   "link": "https://pulse.internetsociety.org/en/blog/2026/11/uncensored-llms-are-hiding-and-spreading-in-plain-sight/",
+   "title": "Uncensored LLMs Are Hiding and Spreading in Plain Sight"
   },
   "bf464081-27ec-5f15-ae9c-d65344274374": {
    "date": "Sat, 21 Nov 2026 00:00:00 GMT",
@@ -486,11 +468,23 @@
    "link": "https://signal.org/blog/protecting-your-privacy/",
    "title": "Signal is Serious About Protecting Your Privacy"
   },
-  "c81e0652-7f96-5d02-b60a-1a18b2d5b98c": {
-   "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-   "incident": "1832",
-   "link": "https://www.asiaone.com/singapore/grab-autonomous-shuttle-punggol-pedestrian-crossing",
-   "title": "Grab reviewing incident after autonomous shuttle fails to give way to woman, child at Punggol crossing"
+  "c0080737-3be7-58e5-98c7-2a03b02e3281": {
+   "date": "Wed, 18 Nov 2026 00:00:00 GMT",
+   "incident": "1859",
+   "link": "https://www.nycourts.gov/reporter/3dseries/2026/2026_26021.htm",
+   "title": "Matter of Newby v Adelphi Univ."
+  },
+  "c2bc8e11-eaac-59e4-b51d-e539a0a6d4b8": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1858",
+   "link": "https://civil.ge/archives/761725",
+   "title": "Government-Critical Blogger Tornike Razmadze Says He Is Target of Discreditation Campaign"
+  },
+  "c35330ca-a0ad-597a-900d-409a84ee9387": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1860",
+   "link": "https://www.gmp-platform.com/article_detail.html?id=37415",
+   "title": "FDAワーニングレターに学ぶ、AI時代のGMPと「Human in the Loop」の重要性"
   },
   "c8b7c531-13ed-5731-8ee4-c2fd51abdddd": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
@@ -504,6 +498,12 @@
    "link": "https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down",
    "title": "Exclusive: Highly classified US national security communications network goes down, sources say"
   },
+  "cd1aab70-95d0-58cb-85d5-b84c63833036": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1859",
+   "link": "https://abc7ny.com/post/adelphi-student-long-island-sues-university-allegations-he-used-ai-write-essay/17980409/",
+   "title": "Adelphi student sues university over allegations he used AI to write essay"
+  },
   "d41f3e7d-d550-5856-be22-88d6c7962d43": {
    "date": "Sat, 21 Nov 2026 00:00:00 GMT",
    "incident": "1835",
@@ -516,11 +516,17 @@
    "link": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
    "title": "Coding Agents Copy Your Secrets to a Hidden File. Thousands Are on GitHub"
   },
-  "d744cace-782e-5d6c-928c-a934fd88cd80": {
-   "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-   "incident": "1832",
-   "link": "https://www.channelnewsasia.com/singapore/lta-grab-pause-av-vehicle-testing-punggol-near-miss-schoolgirl-6531876",
-   "title": "LTA directs Grab to pause some AV testing after near miss with schoolgirl in Punggol"
+  "d9c30204-aa6f-55da-801a-0524a8c0e514": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1858",
+   "link": "https://jam-news.net/ru/%D0%BF%D0%B5%D1%80%D0%B2%D0%B0%D1%8F-%D0%B8%D0%B8-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%81%D1%82%D0%B0-%D0%B2/",
+   "title": "Фейковые видео и слив личных данных: грузинский журналист Торнике Размадзе подвергся цифровой травле"
+  },
+  "da343cf0-d154-551d-9215-44ebd2505a61": {
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "incident": "1858",
+   "link": "https://www.radiotavisupleba.ge/a/diskreditacia-tornike-razmadze/33904136.html",
+   "title": "„დისკრედიტაციის კამპანიაა“. ანონიმური გვერდები და პროსახელისუფლებო მედია თორნიკე რაზმაძის წინააღმდეგ"
   },
   "da9b71c6-7455-5caa-8880-5271c47629f8": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
@@ -539,12 +545,6 @@
    "incident": "1853",
    "link": "https://www.cbs8.com/article/news/local/waymo-driverless-vehicle-gets-stuck-san-diego-trolley-tracks/509-b5564091-5174-4152-a27a-888d135f4bfc",
    "title": "Waymo driverless vehicle gets stuck on San Diego trolley tracks"
-  },
-  "dc70832a-f33d-5ac7-b561-f17f23ff858a": {
-   "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-   "incident": "1831",
-   "link": "https://news.err.ee/1610180470/starship-plans-software-changes-to-improve-delivery-robots-safety",
-   "title": "Starship plans software changes to improve delivery robots' safety"
   },
   "dd5bfe5e-a140-569b-987e-af938dedb0b3": {
    "date": "Sat, 28 Nov 2026 00:00:00 GMT",
@@ -604,7 +604,7 @@
  "Epoch AI data": {
   "https://epoch.ai/benchmarks": {
    "title": "Capabilities & benchmarking",
-   "updated": "Dec. 2, 2026"
+   "updated": "Dec. 3, 2026"
   },
   "https://epoch.ai/data/ai-chip-components": {
    "title": "AI chip components",
@@ -620,7 +620,7 @@
   },
   "https://epoch.ai/data/ai-chip-sales": {
    "title": "AI chip sales",
-   "updated": "Nov. 24, 2026"
+   "updated": "Dec. 2, 2026"
   },
   "https://epoch.ai/data/ai-chip-users": {
    "title": "AI chip users",
@@ -636,7 +636,7 @@
   },
   "https://epoch.ai/data/ai-models": {
    "title": "AI models",
-   "updated": "Dec. 1, 2026"
+   "updated": "Dec. 2, 2026"
   },
   "https://epoch.ai/data/ai-research-use": {
    "title": "AI use in research",
@@ -652,11 +652,11 @@
   },
   "https://epoch.ai/data/cve": {
    "title": "Cyber vulnerabilities",
-   "updated": "Dec. 2, 2026"
+   "updated": "Dec. 3, 2026"
   },
   "https://epoch.ai/data/frontier-lab-hiring": {
    "title": "Frontier Lab Hiring",
-   "updated": "Dec. 2, 2026"
+   "updated": "Dec. 3, 2026"
   },
   "https://epoch.ai/data/gpu-clusters": {
    "title": "GPU clusters",
@@ -664,7 +664,7 @@
   },
   "https://epoch.ai/data/machine-learning-hardware": {
    "title": "Machine learning hardware",
-   "updated": "Nov. 19, 2026"
+   "updated": "Dec. 2, 2026"
   },
   "https://epoch.ai/data/polling": {
    "title": "Polling on AI usage",
