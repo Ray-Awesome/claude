@@ -66,6 +66,12 @@
    "link": "https://www.berkshireassociates.com/blog/department-of-justice-obtains-settlement-based-on-ai-generated-job-advertisements",
    "title": "Department of Justice Obtains Settlement Based on AI-Generated Job Advertisements"
   },
+  "1c2d369e-3cf0-54d6-a295-884b700ecd72": {
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "incident": "1882",
+   "link": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
+   "title": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes"
+  },
   "1e62a315-907f-5f00-a7ae-54f2f27c32f1": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
    "incident": "1872",
@@ -107,12 +113,6 @@
    "incident": "1871",
    "link": "https://abc7.com/story/doordash-says-customer-information-exposed-ai-assisted-data-breach/20117914/",
    "title": "DoorDash says customer data exposed in AI-assisted breach"
-  },
-  "320db71a-81b2-5f27-a78a-68f5f70f52da": {
-   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-   "incident": "1859",
-   "link": "https://www.cbsnews.com/newyork/news/adelphi-university-artificial-intelligence-plagiarism-lawsuit/",
-   "title": "Adelphi University facing lawsuit after AI-assisted plagiarism accusation against student"
   },
   "33b204d7-2b3d-512a-9298-125a50124a1d": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
@@ -180,12 +180,6 @@
    "link": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97097.pdf",
    "title": "投稿記事削除請求事件（令和７年（ワ）第７０６３５号）"
   },
-  "4af6b616-6bbe-55af-b4f3-77f13607a9d2": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1868",
-   "link": "https://apnews.com/article/college-board-sats-cyberattack-ai-hack-567e9dedeae6eb32aa6f73937e0181c3",
-   "title": "Nonprofit that runs the SAT says some of its student accounts were hacked"
-  },
   "4e1f8c50-72c1-5827-ac57-eda2985c3deb": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
    "incident": "1864",
@@ -239,6 +233,12 @@
    "incident": "1871",
    "link": "https://www.journaldemontreal.com/2026/12/03/cyberattaque-chez-doordash-des-renseignements-personnels-de-clients-compromis",
    "title": "Cyberattaque chez DoorDash: des renseignements personnels de clients volés"
+  },
+  "6b07f187-8410-585d-972e-9932bdbdf534": {
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "incident": "1882",
+   "link": "https://chainstack.com/security-incident-nov-2026/",
+   "title": "Incident report: what happened and what customers need to do"
   },
   "6c67746f-231b-5375-aad3-da134fd26ee6": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
@@ -294,12 +294,6 @@
    "link": "https://elgranerodelsur.com/2026/12/02/usan-imagen-de-periodista-persio-maldonado-estafar-incautos/",
    "title": "Usan imagen de periodista Persio Maldonado para estafar incautos"
   },
-  "71982140-3b3f-59d9-a697-630515a6c706": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1868",
-   "link": "https://www.bc.edu/bc-web/offices/student-services/financial-aid/css-profile-updates.html",
-   "title": "CSS Profile Updates"
-  },
   "77c20a4e-fded-5ac3-9d33-9471063322c4": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
    "incident": "1875",
@@ -318,29 +312,35 @@
    "link": "https://adapt.internews.org/2022/02/04/facial-recognition-in-brazil-a-gender-and-race-based-perspective/",
    "title": "Facial Recognition in Brazil: a gender and race-based perspective"
   },
-  "7cd40829-8223-57a6-9784-b19036f75ef8": {
-   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-   "incident": "1858",
-   "link": "https://mythdetector.com/en/discredit-tornike-razmadze/",
-   "title": "AI-Generated Videos Circulate in an Attempt to Discredit Tornike Razmadze"
-  },
   "8020d096-0f80-518b-81ef-9d7994c7cc28": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
    "incident": "1874",
    "link": "https://theautowire.com/2026/12/02/driverless-waymo-phoenix-police-tape-crash-scene/",
    "title": "A Driverless Waymo Crossed Phoenix Police Tape at a Crash With 2 Seriously Hurt, and an Officer Had to Phone Waymo to Get It Out"
   },
+  "805879df-900a-5377-96f9-ea1fb7f62a76": {
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "incident": "1881",
+   "link": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&amp;s=1024310&amp;sms=9462",
+   "title": "AI生成照女網友博老翁同情  苗警銀聯手阻詐"
+  },
+  "805d3e8f-7e72-5886-8462-e85d407408c1": {
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "incident": "1882",
+   "link": "https://defiprime.com/chainstack-breach-node-credential-rotation",
+   "title": "Chainstack breach exposes account data; customers urged to rotate node credentials"
+  },
+  "81507b6f-3a2e-57f2-af1d-1297d8a8cb61": {
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "incident": "1881",
+   "link": "https://news.ltn.com.tw/news/society/breakingnews/5664456",
+   "title": "苗栗8旬翁為愛辦出院匯款 警揭AI美女照有詐"
+  },
   "82c477e5-1c01-5827-ae6c-454ef1a0275f": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
    "incident": "1875",
    "link": "https://www.reuters.com/legal/government/two-us-justice-department-lawyers-face-misconduct-inquiries-over-ai-use-2026-11-18/",
    "title": "Two US Justice Department lawyers face misconduct inquiries over AI use"
-  },
-  "84e3267f-9cbc-55de-ad3f-19d68ccb9e9a": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1868",
-   "link": "https://www.latimes.com/california/story/2026-11-30/college-board-a-i-hack-college-admissions-financial-aid-deadlines",
-   "title": "Locked out and stressed: College Board cyberattack hits students on the cusp of aid deadlines"
   },
   "85cbd78f-4516-5383-a955-8b396be5ff75": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
@@ -365,6 +365,12 @@
    "incident": "1878",
    "link": "https://www.reuters.com/business/aerospace-defense/us-navy-is-building-drone-fleet-take-china-its-not-going-well-2025-08-20/",
    "title": "The US Navy is building a drone fleet to take on China. It's not going well."
+  },
+  "95fd644e-634e-5089-9b26-8f1a40ccc368": {
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "incident": "1882",
+   "link": "https://www.cryptotimes.io/2026/11/12/chainstack-hit-by-ai-driven-artex-breach-exposing-customer-data-and-password-hashes/",
+   "title": "Chainstack Hit by AI-Driven ARTEX Breach Exposing Customer Data and Password Hashes"
   },
   "9a27c8f3-d691-5647-b9bb-cd9a37daa61e": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
@@ -420,17 +426,17 @@
    "link": "https://www.independent.co.uk/news/world/americas/us-politics/los-angeles-protests-fake-ai-videos-b2768507.html",
    "title": "Fake videos and AI chatbots drive disinformation about LA protests"
   },
-  "b34182f0-6f9f-5597-bcfb-391af4816024": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1868",
-   "link": "https://www.washingtonpost.com/education/2026/11/30/students-taking-sat-this-week-must-update-accounts-after-hack-college-board-says/",
-   "title": "Students taking SAT this week must update accounts after hack, College Board says"
-  },
   "b3fd9740-78fe-5b23-b404-59d200fbda48": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
    "incident": "1863",
    "link": "https://oinfo.ru/news/?id=75424",
    "title": "Перепутали с вором. В Одинцово полицейские жёстко задержали режиссёра Фёдора ЕРМОШИНА"
+  },
+  "b53aee3d-27ba-597f-88f0-2af458aa92c4": {
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "incident": "1881",
+   "link": "https://udn.com/news/story/124490/9923101",
+   "title": "好假！AI生成女子在父親靈位前借錢 81歲老翁險遭詐騙"
   },
   "b6027c2f-acfa-58f8-bfc1-aee68d2d9c59": {
    "date": "Sat, 05 Dec 2026 00:00:00 GMT",
@@ -468,12 +474,6 @@
    "link": "https://economictimes.indiatimes.com/tech/software/software-dubbed-racist-for-tripping-on-non-white-face/articleshow/5368732.cms",
    "title": "Software dubbed ‘racist’ for tripping on non-white face"
   },
-  "c2bc8e11-eaac-59e4-b51d-e539a0a6d4b8": {
-   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-   "incident": "1858",
-   "link": "https://civil.ge/archives/761725",
-   "title": "Government-Critical Blogger Tornike Razmadze Says He Is Target of Discreditation Campaign"
-  },
   "c830f210-6151-5f86-b3e8-b1813e430799": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
    "incident": "1865",
@@ -492,35 +492,23 @@
    "link": "https://www.deutschlandfunkkultur.de/in-japan-entscheidet-ein-gericht-ueber-den-schutz-der-menschlichen-stimme-vor-ki-102.html",
    "title": "In Japan entscheidet ein Gericht über den Schutz der menschlichen Stimme vor KI"
   },
-  "cd1aab70-95d0-58cb-85d5-b84c63833036": {
-   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-   "incident": "1859",
-   "link": "https://abc7ny.com/post/adelphi-student-long-island-sues-university-allegations-he-used-ai-write-essay/17980409/",
-   "title": "Adelphi student sues university over allegations he used AI to write essay"
-  },
   "d11495d6-d803-59bd-b9e2-2e2ebf353852": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
    "incident": "1862",
    "link": "https://www.sn.at/salzburg/chronik/betrueger-brachten-mit-promi-video-flachgauer-pensionistin-um-60000-euro-art-687276",
    "title": "Betrüger brachten mit Promivideo Flachgauer Pensionistin um 60.000 Euro"
   },
-  "d61da052-e2da-5d96-ab70-076af21269f5": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1868",
-   "link": "https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837",
-   "title": "College Board investigating possible AI cyberattack that exposed user data"
+  "d489a244-c594-5fd3-84a7-00df7a3d1578": {
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "incident": "1882",
+   "link": "https://www.chaincatcher.com/article/2304061",
+   "title": "Chainstack 披露 10 月底遭遇 AI 驱动的网络攻击：导致客户账户信息暴露"
   },
-  "d9c30204-aa6f-55da-801a-0524a8c0e514": {
-   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-   "incident": "1858",
-   "link": "https://jam-news.net/ru/%D0%BF%D0%B5%D1%80%D0%B2%D0%B0%D1%8F-%D0%B8%D0%B8-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%81%D1%82%D0%B0-%D0%B2/",
-   "title": "Фейковые видео и слив личных данных: грузинский журналист Торнике Размадзе подвергся цифровой травле"
-  },
-  "da343cf0-d154-551d-9215-44ebd2505a61": {
-   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-   "incident": "1858",
-   "link": "https://www.radiotavisupleba.ge/a/diskreditacia-tornike-razmadze/33904136.html",
-   "title": "„დისკრედიტაციის კამპანიაა“. ანონიმური გვერდები და პროსახელისუფლებო მედია თორნიკე რაზმაძის წინააღმდეგ"
+  "d7afef1a-1d40-5b77-9bd2-6662bde8c6ac": {
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "incident": "1882",
+   "link": "https://www.theblock.co/news/ecosystems/2026-11-12-chainstack-security-breach-438509",
+   "title": "Chainstack says AI-powered security breach exposed customer data; threat now contained"
   },
   "db4932b1-8a51-5784-a145-b803318349ec": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
@@ -545,6 +533,12 @@
    "incident": "1864",
    "link": "https://noticias.r7.com/brasilia/disseram-que-eu-era-traficante-diz-pedreiro-preso-injustamente-16122021/",
    "title": "'Disseram que eu era traficante', diz pedreiro preso injustamente"
+  },
+  "e56440d7-6657-5fc2-9a1b-7095930f23c2": {
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "incident": "1881",
+   "link": "https://news.nextapple.com/local/20261206/C0C5289A73B45F5DE8AEFB8F87EDD644",
+   "title": "女網友傳AI生成「靈堂哭泣」照　8旬翁險匯喪葬費"
   },
   "e7010e74-58b8-5d8f-966b-1f4aa91a7717": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
@@ -588,6 +582,12 @@
    "link": "https://www.ktvu.com/news/google-polybuzz-sued-over-alleged-abuse-nine-year-old-girl",
    "title": "Google, PolyBuzz sued over alleged abuse of nine-year-old girl"
   },
+  "fe3e7d6b-cba7-55e0-a86d-9d39107cda6e": {
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "incident": "1882",
+   "link": "https://www.bankinfosecurity.com/cryptohack-roundup-chainstack-luxors-ai-breaches-a-33445",
+   "title": "Cryptohack Roundup: Chainstack and Luxor's AI Breaches"
+  },
   "fea81df1-5fa7-599e-92b9-df50ef04fb23": {
    "date": "Sat, 05 Dec 2026 00:00:00 GMT",
    "incident": "1869",
@@ -604,7 +604,7 @@
  "Epoch AI data": {
   "https://epoch.ai/benchmarks": {
    "title": "Capabilities & benchmarking",
-   "updated": "Dec. 7, 2026"
+   "updated": "Dec. 8, 2026"
   },
   "https://epoch.ai/data/ai-chip-components": {
    "title": "AI chip components",
@@ -632,7 +632,7 @@
   },
   "https://epoch.ai/data/ai-data-centers": {
    "title": "AI data centers",
-   "updated": "Dec. 7, 2026"
+   "updated": "Dec. 8, 2026"
   },
   "https://epoch.ai/data/ai-models": {
    "title": "AI models",
@@ -640,7 +640,7 @@
   },
   "https://epoch.ai/data/ai-research-use": {
    "title": "AI use in research",
-   "updated": "Nov. 9, 2026"
+   "updated": "Dec. 8, 2026"
   },
   "https://epoch.ai/data/arxiv": {
    "title": "AI use in math research",
@@ -652,11 +652,11 @@
   },
   "https://epoch.ai/data/cve": {
    "title": "Cyber vulnerabilities",
-   "updated": "Dec. 7, 2026"
+   "updated": "Dec. 8, 2026"
   },
   "https://epoch.ai/data/frontier-lab-hiring": {
    "title": "Frontier Lab Hiring",
-   "updated": "Dec. 7, 2026"
+   "updated": "Dec. 8, 2026"
   },
   "https://epoch.ai/data/gpu-clusters": {
    "title": "GPU clusters",
