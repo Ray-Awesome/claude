@@ -1,11 +1,5 @@
 {
  "AI Incident Database": {
-  "01917028-0f91-52ed-a86a-b3218d513995": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1868",
-   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "title": "College Board confirms data breach after unauthorized password changes"
-  },
   "06c080e2-0c6a-58ac-8fdf-8b98fd601ea9": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
    "incident": "1863",
@@ -60,6 +54,12 @@
    "link": "https://www.fox10phoenix.com/news/video-shows-waymo-car-cross-police-tape-phoenix-days-after-freeway-pause",
    "title": "Video shows Waymo car cross police tape in Phoenix days after freeway pause"
   },
+  "1af53a9e-6866-5b1b-b5f7-8124231aed4a": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "1884",
+   "link": "https://www.tgrthaber.com/dunya/benzin-parasini-nakit-odemesi-basini-belaya-soktu-aylardir-akaryakit-alamiyor-3271870",
+   "title": "Benzin parasını nakit ödemesi başını belaya soktu: Aylardır akaryakıt alamıyor"
+  },
   "1b3fe159-dc06-519e-b299-3660f9757c5b": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
    "incident": "1873",
@@ -102,29 +102,29 @@
    "link": "https://www.itmedia.co.jp/news/article/2609/30/2000001892/",
    "title": "「声」もパブリシティー権の保護対象に　津田健次郎さんのAI声模倣訴訟で東京地裁が判断──削除請求自体は棄却"
   },
-  "2d02bc9f-7e66-5b5f-9e96-14f77909ba88": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1866",
-   "link": "https://www.cbsnews.com/news/man-accuses-hp-computers-of-being-racist/",
-   "title": "Man Accuses HP Computers of Being Racist"
-  },
   "2fe736de-8de3-5c5b-bc43-e62ab46b46e3": {
    "date": "Sat, 05 Dec 2026 00:00:00 GMT",
    "incident": "1871",
    "link": "https://abc7.com/story/doordash-says-customer-information-exposed-ai-assisted-data-breach/20117914/",
    "title": "DoorDash says customer data exposed in AI-assisted breach"
   },
-  "33b204d7-2b3d-512a-9298-125a50124a1d": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1866",
-   "link": "https://www.theguardian.com/media/pda/2009/dec/23/hewlett-packard",
-   "title": "Are Hewlett-Packard computers really racist?"
-  },
   "3420303c-bfc6-535d-b2cb-630776c4d75b": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
    "incident": "1864",
    "link": "https://noticias.r7.com/brasilia/programa-da-policia-civil-identifica-homem-errado-e-inocente-e-preso-17122021/",
    "title": "Programa da Polícia Civil identifica homem errado e inocente é preso"
+  },
+  "35a48a45-8830-5e62-af6f-532f0b23da6c": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "",
+   "link": "https://nullpt.rs/fingerprinting-bioweapons",
+   "title": "Why Is This Fingerprinting Script Creating Bioweapons?"
+  },
+  "35c9a388-cf5c-54c4-9715-291460c79a34": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "1883",
+   "link": "https://alcybr.com/blog/invoice-fraud-emails-hide-unicode-instructions-to-redirect-ai-email-agents",
+   "title": "Invoice-fraud emails hide Unicode instructions to redirect AI email agents"
   },
   "35d040b7-05ea-5f53-a4da-9d57de8cac44": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
@@ -138,17 +138,17 @@
    "link": "https://www.wired.com/2009/12/hp-notebooks-racist/",
    "title": "HP Investigates Claims of 'Racist' Computers"
   },
+  "36f0c11b-1d78-578e-9ad1-2b1ebbddd82e": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "1884",
+   "link": "https://www.slrmag.co.uk/dcbl-and-vars-technology-extend-contract-to-fight-fuel-theft/",
+   "title": "DCBL and VARS Technology extend contract to fight fuel theft"
+  },
   "372cfe21-7637-542d-8d6f-764c0b68c31f": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
    "incident": "1864",
    "link": "https://estudio.r7.com/rostos-suspeitos-02052024",
    "title": "Rostos suspeitos"
-  },
-  "37ab138c-c029-5c78-be73-69650c475112": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1867",
-   "link": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10269571",
-   "title": "Provvedimento del 3 luglio 2026 [10269571]"
   },
   "390f2c40-8872-5e04-a19c-0a18df202d70": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
@@ -156,11 +156,23 @@
    "link": "https://e-global.pt/noticias/lusofonia/mocambique/mocambique-gaza-aposta-no-autoemprego-juvenil-com-entrega-de-tres-mil-motorizadas-para-taxi-mota-em-xai-xai/",
    "title": "Moçambique: Gaza aposta no autoemprego juvenil com entrega de três mil motorizadas para táxi-mota em Xai-Xai"
   },
+  "3b197072-203f-590e-80fd-94c95be1435e": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "",
+   "link": "https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/",
+   "title": "Fooling AI Agents: Web-Based Indirect Prompt Injection Observed in the Wild"
+  },
   "3da73127-fd1e-5488-8741-c18a139a112f": {
    "date": "Sat, 05 Dec 2026 00:00:00 GMT",
    "incident": "1871",
    "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
    "title": "DoorDash discloses data breach caused by AI-powered cyberattack"
+  },
+  "3dc7d800-389e-548d-9db6-90322037b871": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "1884",
+   "link": "https://www.theguardian.com/money/2025/dec/20/fuel-theft-row-banned-petrol-stations-cash",
+   "title": "Family ‘banned from more than 1,000 petrol stations’ amid fuel theft row"
   },
   "3f9fcc99-4d45-588b-9408-33147096020f": {
    "date": "Sat, 05 Dec 2026 00:00:00 GMT",
@@ -179,6 +191,12 @@
    "incident": "1865",
    "link": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97097.pdf",
    "title": "投稿記事削除請求事件（令和７年（ワ）第７０６３５号）"
+  },
+  "4430c269-c222-5b9b-a798-c0a98cb33b73": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "1883",
+   "link": "https://sublime.security/blog/invoice-fraud-campaign-adds-prompt-injection-aimed-at-email-ai-agents/",
+   "title": "Invoice fraud campaign adds prompt injection aimed at email AI agents"
   },
   "4e1f8c50-72c1-5827-ac57-eda2985c3deb": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
@@ -210,23 +228,11 @@
    "link": "https://www.nationalguard.mil/News/Press-Releases/Article/4213989/guard-identifies-ai-generated-fake-videos/",
    "title": "Guard Identifies AI-Generated Fake Videos"
   },
-  "5f2cd0f9-3ec7-5bc2-a1fa-c665c4daa427": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1867",
-   "link": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10269594",
-   "title": "COMUNICATO STAMPA - Intelligenza artificiale: il Garante privacy sanziona Character.AI. Rilevate criticità anche nella tutela dei minori e nei sistemi di verifica dell'età"
-  },
   "5f433a71-7459-5f5f-9257-346600b16c8a": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
    "incident": "1873",
    "link": "https://www.justice.gov/crt/media/1432361/dl",
    "title": "Settlement Agreement"
-  },
-  "635581e7-21a3-5d3c-9383-fcdd031c5d80": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1866",
-   "link": "https://www.informationweek.com/it-sectors/hp-probes-racist-webcam-claim",
-   "title": "HP Probes 'Racist' Webcam Claim"
   },
   "6437abd2-2475-56a8-b537-670b9b1d68f4": {
    "date": "Sat, 05 Dec 2026 00:00:00 GMT",
@@ -239,6 +245,12 @@
    "incident": "1882",
    "link": "https://chainstack.com/security-incident-nov-2026/",
    "title": "Incident report: what happened and what customers need to do"
+  },
+  "6ba7891a-fb3b-519e-a82d-600e30505566": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "1883",
+   "link": "https://ocean.security/resources/storm-watch/prompt-injection-invoice-hidden-unicode-instruction",
+   "title": "Prompt Injection Invoice Hides an Instruction for AI Assistants in Invisible Unicode"
   },
   "6c67746f-231b-5375-aad3-da134fd26ee6": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
@@ -276,11 +288,11 @@
    "link": "https://poligrafoafrica.com/fact-check/mocambique-governador-de-gaza-recebeu-3-mil-motorizadas-para-auto-emprego-jovem-em-xai-xai/",
    "title": "Moçambique. Governador de Gaza recebeu 3 mil motorizadas para auto-emprego jovem em Xai-Xai?"
   },
-  "6fffcde7-48f7-5389-ac03-26e941b21763": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1866",
-   "link": "https://abc7news.com/archive/7184886/",
-   "title": "Questions of racism surround HP webcam"
+  "7004f911-d78d-5eae-8208-013a07ac5295": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "1884",
+   "link": "https://forecourttrader.co.uk/latest-news/vars-technology-reassures-retailers-that-its-systems-are-sound/713430.article",
+   "title": "Vars Technology reassures retailers that its systems are sound"
   },
   "706a1b63-b0ed-5a32-b1d4-c5fd127ea3fa": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
@@ -299,12 +311,6 @@
    "incident": "1875",
    "link": "https://aiesquire.io/blog/lawyer-public-ai-protective-order-confidentiality",
    "title": "The Confidentiality Breach Happened Before the AI Answered."
-  },
-  "7936b16f-c071-5103-b080-2af6a3dcae4d": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1866",
-   "link": "https://www.cleveland19.com/story/11721658/claim-hp-webcams-cant-see-african-americans/",
-   "title": "Claim: HP Webcams Can't See African-Americans"
   },
   "7c774fc4-c516-5083-a085-ca83ab55f910": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
@@ -366,6 +372,12 @@
    "link": "https://www.reuters.com/business/aerospace-defense/us-navy-is-building-drone-fleet-take-china-its-not-going-well-2025-08-20/",
    "title": "The US Navy is building a drone fleet to take on China. It's not going well."
   },
+  "949d0b34-280a-5de0-955c-d979d19bd1bf": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "1883",
+   "link": "https://ocean.security/resources/blog/prompt-injection-email-attack",
+   "title": "What Is a Prompt Injection Email Attack? Inside Two Zero-Day Phishing Campaigns Written for Your AI Assistant"
+  },
   "95fd644e-634e-5089-9b26-8f1a40ccc368": {
    "date": "Mon, 07 Dec 2026 00:00:00 GMT",
    "incident": "1882",
@@ -396,12 +408,6 @@
    "link": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
    "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh"
   },
-  "a645aeab-679c-5586-b398-e3efb7fa0dab": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1867",
-   "link": "https://www.ilpost.it/2026/07/09/garante-della-privacy-multa-character-ai/",
-   "title": "Il Garante della privacy ha multato il chatbot Character.AI per carenze nel sistema di verifica dell’età"
-  },
   "acb1d8d2-c7cb-588c-b374-d47f678ee921": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
    "incident": "1873",
@@ -414,11 +420,11 @@
    "link": "https://noticiabrasil.net.br/20220426/meu-rosto-minhas-regras-por-que-cresce-o-apelo-para-banir-tecnologias-de-reconhecimento-facial-22404601.html",
    "title": "'Meu rosto, minhas regras': por que cresce o apelo para banir tecnologias de reconhecimento facial?"
   },
-  "adb7f88e-3dcf-5bb0-92e1-e63b3a1cbedf": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1867",
-   "link": "https://www.osservatorio-dataprotection.it/data-protection/intelligenza-artificiale-generativa-e-protezione-dei-dati-personali-il-garante-privacy-sanziona-character-ai/",
-   "title": "Intelligenza artificiale generativa e protezione dei dati personali: il Garante Privacy sanziona Character.AI"
+  "ae464745-6c24-5e9e-a716-8c51eca10bd2": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "1700",
+   "link": "https://www.reuters.com/business/gemini-hacked-three-companies-first-known-breakout-by-google-ai-wsj-reports-2026-09-18/",
+   "title": "Gemini hacked three companies in first known breakout by Google's AI"
   },
   "b1803fd4-61db-51eb-8598-424f24e7566c": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
@@ -468,12 +474,6 @@
    "link": "https://news.tv-asahi.co.jp/news_society/articles/000507600.html",
    "title": "津田健次郎さんがTikTok提訴　生成AIで声を模倣した動画の削除求める"
   },
-  "c0b82090-8679-52b1-bc54-36361f13d3a4": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1866",
-   "link": "https://economictimes.indiatimes.com/tech/software/software-dubbed-racist-for-tripping-on-non-white-face/articleshow/5368732.cms",
-   "title": "Software dubbed ‘racist’ for tripping on non-white face"
-  },
   "c830f210-6151-5f86-b3e8-b1813e430799": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
    "incident": "1865",
@@ -510,12 +510,6 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-11-12-chainstack-security-breach-438509",
    "title": "Chainstack says AI-powered security breach exposed customer data; threat now contained"
   },
-  "db4932b1-8a51-5784-a145-b803318349ec": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1867",
-   "link": "https://live.euronext.com/en/financial-news/italy-privacy-watchdog-fines-characterai-owner-over-age-check-failures",
-   "title": "Italy privacy watchdog fines Character.AI owner over age-check failures"
-  },
   "dd43da88-a471-5d31-9295-b30afc383374": {
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
    "incident": "1878",
@@ -546,12 +540,6 @@
    "link": "https://www.cna.com.tw/news/aopl/202609300258.aspx",
    "title": "聲優津田健次郎控AI仿聲影片　日本首認定聲音受公開權保障"
   },
-  "ea8073c9-816b-53e6-b726-457eeec2fc7d": {
-   "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-   "incident": "1867",
-   "link": "https://www.diritto.it/character-ai-multa-del-garante-per-dati-dei-minori/",
-   "title": "Character.AI e minori, il Garante interviene: multa e nuove regole sulla verifica dell’età"
-  },
   "ecd197b9-c99b-5bc8-bdf2-bf934eafd311": {
    "date": "Thu, 03 Dec 2026 00:00:00 GMT",
    "incident": "1865",
@@ -575,6 +563,18 @@
    "incident": "1880",
    "link": "https://elfarodemelilla.es/la-policia-nacional-esclarece-una-compleja-trama-de-usurpacion-de-identidad-e-identifica-a-una-ciberdelincuente-internacional/",
    "title": "La Policía Nacional esclarece una compleja trama de usurpación de identidad e identifica a una ciberdelincuente internacional"
+  },
+  "f3a73f13-a9aa-597b-b5de-00e93aaff9ef": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "1885",
+   "link": "https://www.bbc.com/news/articles/cp3x71pv1qno",
+   "title": "I wanted ChatGPT to help me. So why did it advise me how to kill myself?"
+  },
+  "f40dc7b8-76de-5d06-a856-6e5c159aae05": {
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "incident": "1884",
+   "link": "https://www.theguardian.com/uk-news/2026/jul/21/petrol-theft-crisis-uk",
+   "title": "‘A guy did a runner in a Jaguar’: the petrol theft scandal – and the garage owner struggling to stop it"
   },
   "f45d7fdb-768a-57e1-800e-9b6112da6aae": {
    "date": "Sat, 05 Dec 2026 00:00:00 GMT",
@@ -604,7 +604,7 @@
  "Epoch AI data": {
   "https://epoch.ai/benchmarks": {
    "title": "Capabilities & benchmarking",
-   "updated": "Dec. 9, 2026"
+   "updated": "Dec. 10, 2026"
   },
   "https://epoch.ai/data/ai-chip-components": {
    "title": "AI chip components",
@@ -636,7 +636,7 @@
   },
   "https://epoch.ai/data/ai-models": {
    "title": "AI models",
-   "updated": "Dec. 8, 2026"
+   "updated": "Dec. 9, 2026"
   },
   "https://epoch.ai/data/ai-research-use": {
    "title": "AI use in research",
@@ -652,11 +652,11 @@
   },
   "https://epoch.ai/data/cve": {
    "title": "Cyber vulnerabilities",
-   "updated": "Dec. 9, 2026"
+   "updated": "Dec. 10, 2026"
   },
   "https://epoch.ai/data/frontier-lab-hiring": {
    "title": "Frontier Lab Hiring",
-   "updated": "Dec. 9, 2026"
+   "updated": "Dec. 10, 2026"
   },
   "https://epoch.ai/data/gpu-clusters": {
    "title": "GPU clusters",
