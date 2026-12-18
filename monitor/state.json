@@ -6,11 +6,11 @@
    "link": "https://www.gsis.gr/anabathmisi-ton-ypodomon-9-12-2026",
    "title": "Αναβάθμιση των υποδομών της Γενικής Γραμματείας Πληροφοριακών Συστημάτων και Ψηφιακής Διακυβέρνησης - Μη διαθεσιμότητα Ψηφιακών Υπηρεσιών (9/12/2026)"
   },
-  "024da6b7-5524-56b1-8c83-c3cca1f112f1": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1892",
-   "link": "https://www.cbc.ca/news/canada/interac-data-security-9.7450260",
-   "title": "Interac says AI-assisted 'data security incident' detected, contained"
+  "03d8098c-0999-50e0-9c8d-474182a0fe26": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1905",
+   "link": "https://www.8world.com/singapore/james-cook-university-cyber-security-incident-3366241",
+   "title": "詹姆斯库克大学系统遭未经授权访问 新加坡校区学生个人资料受影响"
   },
   "07620d0a-f63e-5790-a2cf-809119b45c83": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -23,6 +23,12 @@
    "incident": "1895",
    "link": "https://www.latimes.com/california/story/2026-09-03/hikers-following-google-gemini-ai-route-become-stranded-on-mt-shasta",
    "title": "Lost in the algorithm: Hikers stranded on Mt. Shasta after following Gemini AI’s plan"
+  },
+  "0d213ea9-4234-5952-b034-3fce17adf768": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1904",
+   "link": "https://www.hipaajournal.com/ransomware-healthcare-providers-ca-ma-mo-fl-mi/",
+   "title": "Five Healthcare Providers Report Ransomware-Related Data Breaches"
   },
   "1253b635-f66e-5d01-b2db-65a99d247e62": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -42,17 +48,11 @@
    "link": "https://www.historians.org/wp-content/uploads/2026/03/248-1.pdf",
    "title": "Deposition of Justin Fox (Exhibit 1)"
   },
-  "17d418e8-6a71-50eb-bbf0-529ad3303c2b": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1893",
-   "link": "https://www.bbc.com/news/articles/cy8wppwdxl6o",
-   "title": "Police officer accused of creating AI evidence"
-  },
-  "19afbfe7-dcd3-5b6b-a3bc-2bb04daba8b2": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1701",
-   "link": "https://www.dw.com/zh/%E7%BE%8E%E5%86%9B%E9%99%A9%E7%99%BB%E4%B8%AD%E5%9B%BD%E8%88%B9-%E5%8F%AA%E5%9B%A0ai%E5%81%87%E6%8A%A5%E5%91%8A%E6%83%B9%E7%A5%B8/a-79339041",
-   "title": "AI捏造情报 美军险在中东拦截中国船"
+  "19a36b8e-7847-5b64-b9f1-04c59e319aa6": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1903",
+   "link": "https://www.mjib.gov.tw/news/Details/1/1227",
+   "title": "調查局破獲駭侵消防救護系統案 揪出涉嫌跨國攻擊之駭客"
   },
   "1c2ba9ba-a5bf-5764-b1e2-4dc5f907ccc3": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
@@ -66,12 +66,6 @@
    "link": "https://tuoitre.vn/nld/vu-danh-bac-1000-ti-dong-dung-ai-qua-mat-sinh-trac-hoc-ngan-hang-nha-nuoc-noi-gi-196250602184109275.htm",
    "title": "Vụ đánh bạc 1.000 tỉ đồng, dùng AI \"qua mặt\" sinh trắc học, Ngân hàng Nhà nước nói gì?"
   },
-  "1f64b535-4152-5fbb-a828-e707eb0dc1c4": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1892",
-   "link": "https://mobilesyrup.com/2026/12/07/interac-data-breach-information-impacted/",
-   "title": "Interac suffers data breach, here’s what you need to know"
-  },
   "2176cc61-bde9-5ede-a422-913905e17b5c": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
    "incident": "1895",
@@ -83,6 +77,18 @@
    "incident": "1900",
    "link": "https://www.watson.ch/digital/datenschutz/158942868-hacker-erbeuten-datenbank-backups-von-infomaniak-kunden",
    "title": "Hacker erbeuten Backups von Infomaniak-Kunden"
+  },
+  "25943d7d-feef-5c0b-94cf-29510010923f": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1906",
+   "link": "https://jp.asteria.com/news/2026121647115/",
+   "title": "株主総会システムへの不正アクセスによる個人情報等の漏えいの可能性に関するお詫びとお知らせ"
+  },
+  "28585583-7d51-5053-862b-1c585b714300": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1906",
+   "link": "https://jp.asteria.com/news/2026120846869/",
+   "title": "当社が管理するシステムへの不正アクセスによる個人情報等の漏えいの可能性に関するお詫びとお知らせ"
   },
   "2a5cafac-08f6-5456-8907-ab71d2206534": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -102,17 +108,17 @@
    "link": "https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server",
    "title": "Off the Rails: Inside an Exposed Silent Lynx Server"
   },
-  "2cb1d9f4-89b5-5845-9aef-151530e1bf3c": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1892",
-   "link": "https://www.theglobeandmail.com/business/article-interac-ai-assisted-cyberattack-exposed-personal-or-sensitive/",
-   "title": "Interac cyberattack latest in wave of data breaches"
-  },
   "2cb8d822-4d19-50fe-81a9-f9c2f2db0ad3": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
    "incident": "1895",
    "link": "https://www.cbsnews.com/sacramento/news/mount-shasta-hikers-rescued-california-ai-incorrect-instructions/",
    "title": "Hikers rescued from California's Mount Shasta after ascent planned with incorrect AI information"
+  },
+  "3021ea83-549a-5460-b374-18b3e4b2ccf6": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1906",
+   "link": "https://jp.asteria.com/cs-info-faq202612/",
+   "title": "当社が管理するシステムへの不正アクセスに関するご質問と回答"
   },
   "333d57dd-b1e0-521d-9007-a62bbd124ceb": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -120,11 +126,17 @@
    "link": "https://www.sfchronicle.com/outdoors/article/shasta-climbers-rescued-chatgpt-22414629.php",
    "title": "Climbers rescued from Mount Shasta after relying on AI chatbot to plan trip"
   },
-  "3b1d7d02-a860-57ee-81d9-7c4003d79b53": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1701",
-   "link": "https://www.independent.co.uk/news/world/americas/us-politics/us-military-ai-hallucination-chinese-ship-intercept-b3052760.html",
-   "title": "US military nearly sparked an international crisis by boarding a Chinese ship after getting intel from AI: report"
+  "38aab4b1-e0c3-5b71-b5a8-5d171cfb7518": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1906",
+   "link": "https://jp.asteria.com/news/2026120346734/",
+   "title": "不正アクセスの可能性に関するご報告"
+  },
+  "3cb2b013-ca2f-5794-a867-640e8946da84": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1902",
+   "link": "https://www.leaderdigital.ch/news/hacker-erbeuten-e-mails-und-kontaktdaten-17102.html",
+   "title": "Hacker erbeuten E-Mails und Kontaktdaten"
   },
   "3f1c627f-a43d-5fa8-8346-831eabc61491": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -132,35 +144,17 @@
    "link": "https://www.reuters.com/legal/litigation/waymo-recalls-self-driving-cars-over-closed-freeway-lanes-manual-traffic-control-2026-11-20/",
    "title": "Waymo recalls self-driving cars over closed freeway lanes, manual traffic control"
   },
-  "3f9e650c-127a-5c4a-aaa0-040381198eb1": {
-   "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-   "incident": "1890",
-   "link": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/",
-   "title": "Kansas court says an AI agent’s folder access was submission under a protective order"
-  },
   "41ce6373-6046-5f1c-a6ec-ce3fc6da876f": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "incident": "1900",
    "link": "https://nothuman.ch/ai-news/infomaniak-database-backups-stolen-ai-tools/",
    "title": "Hackers steal customer database backups from Infomaniak, using AI tools"
   },
-  "45a703a9-ae78-5d44-be97-e5fbde7c237f": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1892",
-   "link": "https://globalnews.ca/news/12181781/interac-ai-cyberattack/",
-   "title": "Interac says some customer data was exposed in AI-assisted cyberattack"
-  },
   "45cc28dd-2b3e-5abe-98f2-d227cecc8126": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "incident": "1900",
    "link": "https://www.ictjournal.ch/news/2026-12-07/infomaniak-victime-dun-vol-de-sauvegardes-de-bases-de-donnees",
    "title": "Infomaniak victime d'un vol de sauvegardes de bases de données"
-  },
-  "4608cab5-fb9d-537a-950f-b96cbce32bae": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1701",
-   "link": "https://www.cnn.com/2026/09/19/politics/democrats-letter-ai-investigation-military",
-   "title": "Democrats call for investigation into faulty AI-assisted intel report"
   },
   "46eb614a-13fa-5e19-beed-cc674a3462b9": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -180,11 +174,11 @@
    "link": "https://www.inside-it.ch/infomaniak-meldet-datendiebstahl-20261208",
    "title": "Cyberangriff auf Infomaniak"
   },
-  "4e8f69ef-50be-522e-aa1c-2e3f980cada8": {
-   "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-   "incident": "1890",
-   "link": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130=",
-   "title": "Airbnb, Inc. v. Tillman (D. Kan.) — Memorandum and Order (Dkt. 130)"
+  "4f327a01-0451-5bb1-b9d0-0aca7651163c": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1906",
+   "link": "https://support.asteria.com/hc/ja/articles/64891984190105--%E9%87%8D%E8%A6%81-%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E5%86%8D%E8%A8%AD%E5%AE%9A%E3%81%AE%E3%81%8A%E9%A1%98%E3%81%84",
+   "title": "【重要】パスワード再設定のお願い"
   },
   "4f7578fe-abd7-58ba-9d58-3c8569b88d81": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
@@ -192,23 +186,35 @@
    "link": "https://cvindependent.com/2026/01/holding-on-to-history-uc-riverside-makes-progress-in-securing-the-future-of-the-california-digital-newspaper-collection/",
    "title": "Holding On to History: UC-Riverside Makes Progress in Securing the Future of the California Digital Newspaper Collection"
   },
-  "538827c7-7467-5fb7-9061-42b083963936": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1892",
-   "link": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
-   "title": "Payment systems unaffected by Interac data security incident"
+  "53a6a37f-3ebc-5d00-9b7a-ea7dd14aa114": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1904",
+   "link": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/missouri-hospital-hit-by-ransomware-attack/",
+   "title": "Missouri hospital hit by ransomware attack"
   },
-  "53cd7b84-768e-5e33-a7ec-694c6e4d7432": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1893",
-   "link": "https://www.ukpolicelawblog.com/ai-generated-statements-condemned-by-the-court-of-appeal/",
-   "title": "AI-generated statements condemned by the Court of Appeal"
+  "5446e1fc-74ce-5d8e-8e10-1f1dae1b19c8": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1902",
+   "link": "https://www.leaderdigital.ch/news/cyberangriff-zwingt-abacus-server-vom-netz-zu-nehmen-17077.html",
+   "title": "Cyberangriff zwingt Abacus, Server vom Netz zu nehmen"
+  },
+  "58da7da9-dd0d-53f4-abd8-f2f8300dd9d3": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1903",
+   "link": "https://www.typd.gov.tw/index.php?action=view&amp;catid=18&amp;cid=1&amp;id=131292&amp;pg=0",
+   "title": "中壢分局偵辦非法殯葬業者勾結駭客案"
   },
   "5aeaa2ac-8faf-5e2b-a844-3541d8d1c5b4": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "incident": "1899",
    "link": "https://www.reuters.com/legal/government/kazakhstan-linked-hackers-used-ai-steal-tajik-government-documents-researchers-2026-11-11/",
    "title": "Kazakhstan-linked hackers used AI to steal Tajik government documents, researchers say"
+  },
+  "5aed62b8-80d5-5f82-bb5e-1d8520843608": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1906",
+   "link": "https://support.asteria.com/hc/ja/articles/64939715355545--%E9%87%8D%E8%A6%81-ADN%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E5%86%8D%E8%A8%AD%E5%AE%9A%E3%81%AB%E4%BC%B4%E3%81%86-Warp%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E5%81%B4%E5%A5%91%E7%B4%84%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1%E6%9B%B4%E6%96%B0%E3%81%AE%E3%81%8A%E9%A1%98%E3%81%84",
+   "title": "【重要】ADNパスワード再設定に伴う、Warpサーバー側契約アカウント情報更新のお願い"
   },
   "5c0e9ef6-4cdb-5830-9c6d-5e5cf4c5091d": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -222,12 +228,6 @@
    "link": "https://www.mindigital.gr/archives/9475",
    "title": "Δημήτρης Παπαστεργίου: Ενισχύουμε την κυβερνοασφάλεια του Δημοσίου με παρεμβάσεις και επενδύσεις 320 εκατ. ευρώ – Υποχρεωτική αλλαγή κωδικών TAXISnet ανά εξάμηνο"
   },
-  "5dae5799-d054-52da-ab93-54b65f8d053f": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1701",
-   "link": "https://www.straitstimes.com/world/united-states/flawed-ai-linked-intel-almost-led-us-to-board-china-ship-report",
-   "title": "Flawed AI-linked intel almost led US to board China ship: Report"
-  },
   "5e96b96d-40d3-5386-af55-7c1586ff1e4b": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "incident": "1900",
@@ -240,17 +240,17 @@
    "link": "https://fuitesinfos.fr/article/2026-12-04-infomaniak",
    "title": "Infomaniak : fuite de données dans les sauvegardes des sites hébergés"
   },
-  "5fa2be4b-24d8-5f1e-9da1-d029406852b8": {
-   "date": "Mon, 14 Dec 2026 00:00:00 GMT",
-   "incident": "1897",
-   "link": "https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936",
-   "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say"
-  },
   "64ca5297-56e3-5793-871c-9211130341ac": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "incident": "1899",
    "link": "https://www.azattyq.org/a/33896793.html",
    "title": "Reuters: Қазақстанға қатысы бар хакерлер Тәжікстанның мемлекеттік жүйесінен құжаттарды ұрлаған"
+  },
+  "6504d7e6-210a-52a3-8084-7a9ac6931378": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1903",
+   "link": "https://www.mirrormedia.mg/story/20261116edi037",
+   "title": "月收10多萬賣「死亡快訊」！AI駭客入侵消防系統　盜個資給殯葬業者搶生意"
   },
   "67f06531-7403-52d6-abec-81c8e7070f2b": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
@@ -270,17 +270,17 @@
    "link": "https://www.neh.gov/grants/manage/award-reinstatement-instructions",
    "title": "Award Reinstatement Instructions"
   },
-  "713cd9a4-1d73-582d-894e-5acbba626940": {
-   "date": "Mon, 14 Dec 2026 00:00:00 GMT",
-   "incident": "1897",
-   "link": "https://www.nextgov.com/cybersecurity/2026/12/national-park-service-faces-active-security-incident-and-orders-password-reset/417751/",
-   "title": "National Park Service faces ‘active security incident’ and orders password reset"
+  "714da1f9-226e-55a6-9c6d-a93901558d4a": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1903",
+   "link": "https://tyenews.com/2026/09/1402299/",
+   "title": "無良！中壢男自營殯葬業疑向喪家敲竹槓 口袋竟藏喪屍煙彈"
   },
-  "7549ab2c-7c18-532c-9675-c551a34408b2": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1893",
-   "link": "https://www.independent.co.uk/news/uk/crime/microsoft-copilot-court-statement-jerome-gibson-b3054299.html",
-   "title": "Police officer asked AI to write victim statement ‘to make judge weep’"
+  "7697fe5f-269e-548f-8154-e3c44851d267": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1902",
+   "link": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff",
+   "title": "Update: Abacus kehrt nach Cyberangriff schrittweise zum Normalbetrieb zurück"
   },
   "78fbeda1-d7fa-534a-9154-7656ae02da5a": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
@@ -300,12 +300,6 @@
    "link": "https://www.nysd.uscourts.gov/sites/default/files/2026-05/NEH.sj_.pdf",
    "title": "Opinion and Order Granting Plaintiffs’ Motion for Summary Judgment and Denying Defendants’ Motion for Summary Judgment"
   },
-  "7ad16871-3b47-5f69-8dab-d9544a2804af": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1701",
-   "link": "https://brokenctrl.com/chatbot-intelligence-report-boarding-team",
-   "title": "A Chatbot Wrote the Intelligence Report, and an Armed Boarding Team Was Preparing to Act on It"
-  },
   "7b0b85c6-6346-5d82-9f9a-3ebfc5dabc7b": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "incident": "1898",
@@ -318,35 +312,11 @@
    "link": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
    "title": "Hackers targeted over 80 federal, state, local government agencies through Microsoft flaw"
   },
-  "82395fdc-9197-5ce9-9031-86d10bda8563": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1701",
-   "link": "https://www.warner.senate.gov/wp-content/uploads/2026/09/Warner-Reed-Coons-to-Hegseth-Clayton-re-AI-targeting-09.19.2026.pdf",
-   "title": "Letter from Senators Mark R. Warner, Jack Reed, and Christopher A. Coons Requesting an Investigation into AI-Enabled Targeting Errors"
-  },
-  "82ca4651-7254-5a72-9b41-307af1940870": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1893",
-   "link": "https://www.mills-reeve.com/blogs/health-and-care/october-2026/ai-generated-witness-statements-a-warning-from-the-court-of-appeal/",
-   "title": "AI-generated witness statements: A warning from the Court of Appeal"
-  },
-  "887bb333-1d92-55a1-86ed-522ddebbf174": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1893",
-   "link": "https://www.telegraph.co.uk/news/2026/09/22/police-officer-used-ai-write-statement/",
-   "title": "Police officer used AI to write statement that would ‘make judge weep’"
-  },
   "889d6ebd-f238-51af-8a0e-785b87776ed8": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
    "incident": "1895",
    "link": "https://www.redding.com/story/news/local/california/2026/09/02/hikers-rescued-on-mt-shasta-after-google-ai-planning-error/91577981007/",
    "title": "California hikers using Gemini AI left stranded on Mt. Shasta"
-  },
-  "8b53f6f3-f9b7-51a4-8524-f25ac56af77c": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1701",
-   "link": "https://themedialine.org/life-lines/technology/the-false-ai-intelligence-that-nearly-sent-us-forces-after-a-chinese-ship/",
-   "title": "The False AI Intelligence That Nearly Sent US Forces After a Chinese Ship"
   },
   "8dd9cc66-5061-5f6d-949d-69b452f46b66": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -354,17 +324,17 @@
    "link": "https://www.hudsonrock.com/blog/inside-an-exposed-nemesiis-workspace-targeting-government-systems",
    "title": "Inside an Exposed NemesIIS Workspace Targeting Government Systems"
   },
+  "914c5606-a38f-5bdc-9983-ec07f3d6aecb": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1904",
+   "link": "https://www.claimdepot.com/data-breach/cameron-regional-medical-center-2026",
+   "title": "Cameron Regional Medical Confirms Ransomware Attack"
+  },
   "94270a96-61d2-5ae2-9517-924af6452be9": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "incident": "1900",
    "link": "https://www.ipcrime.com/2026/12/06/infomaniak-website-database-backup-security-incident-december-2026/",
    "title": "Infomaniak detects unauthorized download of website database backups"
-  },
-  "9a604ba5-e710-59cb-a081-a07514dd8212": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1701",
-   "link": "https://www.globaltimes.cn/page/202609/1370982.shtml",
-   "title": "False AI-generated US intelligence highlights urgent need for China-US cooperation on AI safety: experts"
   },
   "9e5e4301-3547-56db-94fb-713edd981dff": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -378,17 +348,17 @@
    "link": "https://apnews.com/article/greece-cyberattack-security-ai-0e82fc4057e979e8eac8507888899074",
    "title": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year"
   },
+  "9ef1805f-592f-55e5-ac98-2eb1a98e6c70": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1905",
+   "link": "https://www.jcu.edu.sg/personal-data-breach-notice",
+   "title": "Personal Data Breach Notice"
+  },
   "9efd1022-7c9b-51a2-b077-1390cbd205eb": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
    "incident": "1894",
    "link": "https://octanedaily.com/news/waymo-recalls-4488-robotaxis-freeway-police-signals/",
    "title": "Waymo Recalls Its Entire Driverless Fleet Twice in One Day"
-  },
-  "9fbb1303-8426-5b18-88ed-d90778feca06": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1701",
-   "link": "https://www.sofx.com/when-ai-fails-dangerously/",
-   "title": "When AI Fails Dangerously"
   },
   "a042bd49-8c3b-522c-b663-de5ae63836df": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
@@ -396,17 +366,47 @@
    "link": "https://www.washingtonpost.com/style/2025/05/20/neh-grants-canceled-history-documentaries/",
    "title": "Will federal funding cuts spell the end for history documentaries?"
   },
+  "a4393c45-c638-5b9e-b0e2-170aef0a2276": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1905",
+   "link": "https://www.straitstimes.com/singapore/personal-data-exposed-in-cyberattack-on-james-cook-universitys-singapore-australia-systems",
+   "title": "Student data exposed in cyberattack on James Cook University’s Singapore, Australia systems"
+  },
   "a5c03963-83bf-5bd8-a1ef-99a618c65543": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "incident": "1901",
    "link": "https://pylinews.gr/%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%AF%CE%BD%CF%89%CF%83%CE%B7-%CF%84%CE%B7%CF%82-%CE%B3%CE%B3%CF%80%CF%83%CF%88%CE%B4-%CF%83%CF%87%CE%B5%CF%84%CE%B9%CE%BA%CE%AC-%CE%BC%CE%B5-%CE%B5%CE%BD%CF%84%CE%BF/",
    "title": "Ανακοίνωση της ΓΓΠΣΨΔ σχετικά με εντοπισμό και αντιμετώπιση περιστατικού κυβερνοεπίθεσης"
   },
+  "a659352d-fe03-5c97-9dc8-64f25319f4a2": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1905",
+   "link": "https://www.zaobao.com.sg/news/singapore/story20261210-10133650",
+   "title": "詹姆斯库克大学学生个资恐外泄 疑有人利用AI代理查询数据库"
+  },
+  "a8e0a720-7f6b-5d42-ae85-d3d3f5f4ef43": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1904",
+   "link": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+   "title": "How Hackers Are Stealing Your Deepest Secrets"
+  },
   "aa2d0f82-99ab-5e23-8228-67c7db9a728a": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "incident": "1402",
    "link": "https://www.newsobserver.com/news/politics-government/article316358427.html",
    "title": "DOGE canceled a grant to NC Central using ChatGPT. Now, it’s reinstated."
+  },
+  "abbc76df-7651-5bb0-946c-a02fc73718b6": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1905",
+   "link": "https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students",
+   "title": "James Cook University Singapore hit by cyber incident; personal data of current and former students accessed"
+  },
+  "ad3de469-cbee-5eb6-9969-fde9b03d4dd9": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1902",
+   "link": "https://www.abacus.ch/cyberangriff",
+   "title": "Cyberangriff"
   },
   "adaded96-325c-5af7-b1e5-1b58e0922842": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -426,6 +426,12 @@
    "link": "https://www.ozodi.org/a/duzdii-hujjathoi-harbi-va-amniyatii-tojikiston-dar-yak-hamlai-rakhnagaroni-interneti/33895371.html",
    "title": "CloudSek аз рабуда шудани ҳуҷҷатҳои ҳарбӣ ва амниятии Тоҷикистон дар як ҳамлаи интернетӣ хабар дод"
   },
+  "ba464539-3af0-5040-8860-fdc1f7b9c0ea": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1905",
+   "link": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496#live-blog-post-368174",
+   "title": "James Cook University confirms Singapore campus hack"
+  },
   "bfad0728-554a-580b-bf39-c8f7a52b6f05": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
    "incident": "1895",
@@ -438,23 +444,11 @@
    "link": "https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls",
    "title": "Waymo conquered city streets — why does it keep stumbling on freeways?"
   },
-  "c3e07527-86f3-5393-a2ef-a6701f4021fe": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1893",
-   "link": "https://www.thesun.co.uk/news/40464956/cop-ai-generate-victim-statement/",
-   "title": "Cop used AI to generate victim statement to ‘make a judge or reader weep’ and achieve the ‘highest sentence’"
-  },
   "c4524361-71f6-5b09-87ea-de7cc71929b9": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
    "incident": "1896",
    "link": "https://vnexpress.net/dung-ai-tao-khuon-mat-gia-de-rua-tien-hon-1-000-ty-dong-4891929.html",
    "title": "Dùng AI làm giả mặt chủ tài khoản để rửa tiền hơn 1.000 tỷ đồng"
-  },
-  "c5ebf739-5262-58cc-9b4d-d7c1f501fbad": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1701",
-   "link": "https://transcripts.cnn.com/show/ebo/date/2026-09-18/segment/01",
-   "title": "Erin Burnett Outfront"
   },
   "c94f56ad-6ee2-50b0-83b9-ca4a63474beb": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
@@ -468,11 +462,11 @@
    "link": "https://shattered.io/at/deutz-serdia-supply-chain-angriff-microsoft-1000-geraete/",
    "title": "DEUTZ SerDia: Über 1.000 Geräte, 7 Skripte in 103 Min"
   },
-  "cfad4389-e8c5-5ee3-a204-b6fbc0523739": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1893",
-   "link": "https://www.theguardian.com/technology/2026/nov/26/dozens-of-court-cases-in-england-and-wales-affected-by-undisclosed-ai-use-in-2026",
-   "title": "Dozens of court cases in England and Wales affected by undisclosed AI use in 2026"
+  "cb9c2e31-a5c0-5ffd-afc8-346e7079a692": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1906",
+   "link": "https://www.ipcrime.com/2026/12/08/asteria-20635-customer-reseller-records-possible-exposure-december-2026/",
+   "title": "Asteria confirms some support comments and attachments were taken"
   },
   "d07442cf-b67b-5ee4-8566-318cfa40be03": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
@@ -522,23 +516,29 @@
    "link": "https://bes.media/news/hakery-svyazannye-s-kazahstanom-pohitili-dokumenty-minoborony-tadzhikistana-reuters/",
    "title": "Хакеры, связанные с Казахстаном, похитили документы минобороны Таджикистана – Reuters"
   },
-  "e0cb4b8e-f4c7-572f-993b-8345ba977dac": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1701",
-   "link": "https://www.mfa.gov.cn/eng/xw/fyrbt/202609/t20260921_12027763.html",
-   "title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on September 21, 2026"
-  },
   "e15d7b67-c726-583d-ba17-34e4e2320815": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "incident": "1899",
    "link": "https://therecord.media/kazakhstan-hackers-central-asia",
    "title": "Kazakhstan-linked hackers used AI agent to spy on Central Asian governments"
   },
-  "e6bff0c0-081c-56af-b3d7-bae0285d1f97": {
-   "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-   "incident": "1890",
-   "link": "https://edrm.net/2026/12/violation-of-ai-protective-order/",
-   "title": "Violation of AI Protective Order"
+  "e34bc839-0c9c-5ed9-afb5-aed697cb8f37": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1903",
+   "link": "https://news.pts.org.tw/article/835881",
+   "title": "非法殯葬業者勾結駭客 AI入侵消防系統截聽救護通訊"
+  },
+  "e5c78e3e-a6bb-5b11-8c26-95d8463a51a6": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1906",
+   "link": "https://itpostjp.com/security/asteria-unauthorized-access-20635-accounts-shareholder-ai-attack-followup/",
+   "title": "アステリアへの不正アクセス続報、顧客アカウント最大2万635件と株主情報延べ2万901件が対象に。攻撃にAIが使われた可能性が高いと同社が判断"
+  },
+  "e7f839f4-206d-5692-93c2-1230f9d1ca4b": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1903",
+   "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/16/2003867840",
+   "title": "Three detained over fire department hack to solicit funeral clients"
   },
   "e8619454-ea2e-53c8-88ac-eda16fc839d6": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -564,23 +564,23 @@
    "link": "https://infomaniakstatus.com/l1jPWM4PEW/",
    "title": "Incident de sécurité sur des sauvegardes de bases de données"
   },
-  "ec710f09-75b8-58f8-995f-4222d16ee93b": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1892",
-   "link": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
-   "title": "Interac statement on data security incident: payment and verification services not affected"
+  "eb7fd08a-ef9c-53d5-ae70-9208494feb4e": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1903",
+   "link": "https://newtalk.tw/news/view/2026-11-16/1071463",
+   "title": "駭客入侵消防救護系統！賣OHCA資訊協助殯葬業搶大體 桃園消防局：已調整安全機制"
   },
-  "ee914e9c-bbbd-50cb-8332-e671e4293b60": {
-   "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-   "incident": "1890",
-   "link": "https://legaltechcircle.com/insights/ai-agent-protective-order-airbnb-tillman/",
-   "title": "AI Agent Access Counts as Submission, Kansas Court Rules"
+  "ec52d7a5-6113-5d9c-8deb-6c41a8a3a94f": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1904",
+   "link": "https://www.aol.com/articles/notice-data-incident-010000000.html",
+   "title": "Notice of Data Incident"
   },
-  "f17fcc29-81d0-564a-92f9-9e3ca1a05fd6": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1893",
-   "link": "https://www.serjeantsinn.com/wp-content/uploads/2026/10/JEROME-GIBSON-AI-VPS.pdf",
-   "title": "Rex v Jerome Gibson [2026] EWCA Crim 1302"
+  "f10a2db6-4303-5476-b05f-0c002b3c0e51": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1903",
+   "link": "https://www.cna.com.tw/news/asoc/202611160099.aspx",
+   "title": "殯葬業者勾結駭客攻擊消防系統　桃檢指揮警調追查羈押2人"
   },
   "f2f32190-3e49-5c63-a228-60da61b72441": {
    "date": "Mon, 14 Dec 2026 00:00:00 GMT",
@@ -594,17 +594,17 @@
    "link": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
    "title": "Chinese-speaking ARTEX Actor Gains Access To Over 80 U.S. Government Servers In Under 13 hours, Leveraging NemesIIS Vulnerability"
   },
-  "f78ae250-eb5b-5060-9f79-71ecd8ee1101": {
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "incident": "1893",
-   "link": "https://www.bbc.com/news/articles/c6vgyq1dx7k1o",
-   "title": "Police officer used AI to create statement - court"
+  "feb5b639-a378-5898-b772-1d912bef32e2": {
+   "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+   "incident": "1902",
+   "link": "https://www.srf.ch/news/schweiz/cyberattacke-hacker-greifen-ostschweizer-software-anbieter-abacus-an",
+   "title": "Cyberattacke - Hacker greifen Ostschweizer Software-Anbieter Abacus an"
   }
  },
  "Epoch AI data": {
   "https://epoch.ai/benchmarks": {
    "title": "Capabilities & benchmarking",
-   "updated": "Dec. 17, 2026"
+   "updated": "Dec. 18, 2026"
   },
   "https://epoch.ai/data/ai-chip-components": {
    "title": "AI chip components",
@@ -636,7 +636,7 @@
   },
   "https://epoch.ai/data/ai-models": {
    "title": "AI models",
-   "updated": "Dec. 11, 2026"
+   "updated": "Dec. 18, 2026"
   },
   "https://epoch.ai/data/ai-research-use": {
    "title": "AI use in research",
@@ -652,11 +652,11 @@
   },
   "https://epoch.ai/data/cve": {
    "title": "Cyber vulnerabilities",
-   "updated": "Dec. 17, 2026"
+   "updated": "Dec. 18, 2026"
   },
   "https://epoch.ai/data/frontier-lab-hiring": {
    "title": "Frontier Lab Hiring",
-   "updated": "Dec. 17, 2026"
+   "updated": "Dec. 18, 2026"
   },
   "https://epoch.ai/data/gpu-clusters": {
    "title": "GPU clusters",
