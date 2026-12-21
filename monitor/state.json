@@ -12,11 +12,11 @@
    "link": "https://www.8world.com/singapore/james-cook-university-cyber-security-incident-3366241",
    "title": "詹姆斯库克大学系统遭未经授权访问 新加坡校区学生个人资料受影响"
   },
-  "07620d0a-f63e-5790-a2cf-809119b45c83": {
-   "date": "Mon, 14 Dec 2026 00:00:00 GMT",
-   "incident": "1894",
-   "link": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E087-0776.pdf",
-   "title": "Part 573 Safety Recall Report 26E087"
+  "06c23946-f00a-5f6d-9099-470993fd620a": {
+   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+   "incident": "1910",
+   "link": "https://quantumauditlab.com/en/articles/anthropic-pretraining-misalignment/",
+   "title": "Anthropic's Pretraining Study: What Filtering Misses"
   },
   "07b39d5f-bf22-55c5-afb6-cf20b7487a78": {
    "date": "Fri, 18 Dec 2026 00:00:00 GMT",
@@ -29,6 +29,12 @@
    "incident": "1904",
    "link": "https://www.hipaajournal.com/ransomware-healthcare-providers-ca-ma-mo-fl-mi/",
    "title": "Five Healthcare Providers Report Ransomware-Related Data Breaches"
+  },
+  "0deb3f84-25f7-5a40-9958-91bab3fb0a89": {
+   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+   "incident": "1910",
+   "link": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
+   "title": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement"
   },
   "13d06832-f196-55dd-9f8d-def3c2fe52e4": {
    "date": "Sat, 19 Dec 2026 00:00:00 GMT",
@@ -252,12 +258,6 @@
    "link": "https://www.kmu.gov.ua/en/news/premier-ministr-proviv-zustrich-z-dyplomatamy-bilia-natsionalnoi-opery-de-vluchyv-rosiiskyi-dron-pid-chas-repetytsii-shchedryka",
    "title": "Prime Minister meets diplomats outside the National Opera, struck by a Russian drone during preparations for a \"Shchedryk\" rehearsal"
   },
-  "6d9ad393-193a-53c3-a326-a1237bf7d7d3": {
-   "date": "Tue, 15 Dec 2026 00:00:00 GMT",
-   "incident": "1402",
-   "link": "https://www.neh.gov/grants/manage/award-reinstatement-instructions",
-   "title": "Award Reinstatement Instructions"
-  },
   "712baa30-3496-5c72-80cc-b1d7b1a06c00": {
    "date": "Sat, 19 Dec 2026 00:00:00 GMT",
    "incident": "1909",
@@ -275,12 +275,6 @@
    "incident": "1902",
    "link": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff",
    "title": "Update: Abacus kehrt nach Cyberangriff schrittweise zum Normalbetrieb zurück"
-  },
-  "78fbeda1-d7fa-534a-9154-7656ae02da5a": {
-   "date": "Tue, 15 Dec 2026 00:00:00 GMT",
-   "incident": "1402",
-   "link": "https://cdn.knightcolumbia.org/foia/Authors-Guild-v-NEH-2026.09.09-2d-Cir-Government-Opening-Brief.pdf",
-   "title": "Brief for National Endowment for the Humanities, Michael McDonald, United States DOGE Service; Amy Gleason; Nate Cavanaugh & Justin Fox"
   },
   "796b390a-5c69-52a7-adb4-33eb2d3c6052": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
@@ -347,12 +341,6 @@
    "incident": "1905",
    "link": "https://www.jcu.edu.sg/personal-data-breach-notice",
    "title": "Personal Data Breach Notice"
-  },
-  "a042bd49-8c3b-522c-b663-de5ae63836df": {
-   "date": "Tue, 15 Dec 2026 00:00:00 GMT",
-   "incident": "1402",
-   "link": "https://www.washingtonpost.com/style/2025/05/20/neh-grants-canceled-history-documentaries/",
-   "title": "Will federal funding cuts spell the end for history documentaries?"
   },
   "a1d93e7d-9a57-5ceb-91da-7a834f13d91b": {
    "date": "Sat, 19 Dec 2026 00:00:00 GMT",
@@ -438,6 +426,12 @@
    "link": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496#live-blog-post-368174",
    "title": "James Cook University confirms Singapore campus hack"
   },
+  "c1eb1b5c-5cb6-5b93-9fe3-0d7ed0fa59d2": {
+   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+   "incident": "1910",
+   "link": "https://techstrong.ai/ai-governance/anthropic-model-leaks-internal-key-via-spontaneous-misalignment/",
+   "title": "Anthropic Model Leaks Internal Key via ‘Spontaneous Misalignment’"
+  },
   "c52ed193-bafc-52e8-b589-99dee41df5b8": {
    "date": "Sat, 19 Dec 2026 00:00:00 GMT",
    "incident": "1909",
@@ -479,6 +473,12 @@
    "incident": "1900",
    "link": "https://infomaniakstatus.com/en/l1jPWM4PEW/",
    "title": "Security incident involving database backups"
+  },
+  "d6e9a940-0d56-551b-a8ab-760881b107be": {
+   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+   "incident": "1910",
+   "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "title": "Pretraining data can play a large role in misalignment"
   },
   "dae257a2-161b-5747-ab4e-09405ef5b066": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
@@ -604,7 +604,7 @@
  "Epoch AI data": {
   "https://epoch.ai/benchmarks": {
    "title": "Capabilities & benchmarking",
-   "updated": "Dec. 20, 2026"
+   "updated": "Dec. 21, 2026"
   },
   "https://epoch.ai/data/ai-chip-components": {
    "title": "AI chip components",
@@ -636,7 +636,7 @@
   },
   "https://epoch.ai/data/ai-models": {
    "title": "AI models",
-   "updated": "Dec. 19, 2026"
+   "updated": "Dec. 21, 2026"
   },
   "https://epoch.ai/data/ai-research-use": {
    "title": "AI use in research",
@@ -652,11 +652,11 @@
   },
   "https://epoch.ai/data/cve": {
    "title": "Cyber vulnerabilities",
-   "updated": "Dec. 20, 2026"
+   "updated": "Dec. 21, 2026"
   },
   "https://epoch.ai/data/frontier-lab-hiring": {
    "title": "Frontier Lab Hiring",
-   "updated": "Dec. 20, 2026"
+   "updated": "Dec. 21, 2026"
   },
   "https://epoch.ai/data/gpu-clusters": {
    "title": "GPU clusters",
