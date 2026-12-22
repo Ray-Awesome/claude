@@ -234,12 +234,6 @@
    "link": "https://www.open.online/2026/12/14/giudice-annalisa-palomba-sentenze-ai-processo-disciplinare-csm/",
    "title": "«Ha scritto 27 sentenze con l’intelligenza artificiale», a processo la prima giudice in Italia: il caso citato che non esisteva e cosa rischia"
   },
-  "67f06531-7403-52d6-abec-81c8e7070f2b": {
-   "date": "Tue, 15 Dec 2026 00:00:00 GMT",
-   "incident": "1402",
-   "link": "https://www.historians.org/wp-content/uploads/2026/03/248-12.pdf",
-   "title": "National Endowment for the Humanities DEI Grant Summary (Exhibit 12)"
-  },
   "69cce79a-4722-5825-942d-f949a8bce3b8": {
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "incident": "1900",
@@ -419,6 +413,12 @@
    "incident": "1907",
    "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065684/",
    "title": "Russian drone strikes near German Embassy and National Opera in central Kyiv – photos, video"
+  },
+  "b7c0944c-c99a-5811-a18a-d16465a23963": {
+   "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+   "incident": "",
+   "link": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
+   "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs"
   },
   "ba464539-3af0-5040-8860-fdc1f7b9c0ea": {
    "date": "Wed, 16 Dec 2026 00:00:00 GMT",
@@ -604,7 +604,7 @@
  "Epoch AI data": {
   "https://epoch.ai/benchmarks": {
    "title": "Capabilities & benchmarking",
-   "updated": "Dec. 21, 2026"
+   "updated": "Dec. 22, 2026"
   },
   "https://epoch.ai/data/ai-chip-components": {
    "title": "AI chip components",
@@ -620,7 +620,7 @@
   },
   "https://epoch.ai/data/ai-chip-sales": {
    "title": "AI chip sales",
-   "updated": "Dec. 2, 2026"
+   "updated": "Dec. 21, 2026"
   },
   "https://epoch.ai/data/ai-chip-users": {
    "title": "AI chip users",
@@ -632,7 +632,7 @@
   },
   "https://epoch.ai/data/ai-data-centers": {
    "title": "AI data centers",
-   "updated": "Dec. 14, 2026"
+   "updated": "Dec. 22, 2026"
   },
   "https://epoch.ai/data/ai-models": {
    "title": "AI models",
@@ -652,11 +652,11 @@
   },
   "https://epoch.ai/data/cve": {
    "title": "Cyber vulnerabilities",
-   "updated": "Dec. 21, 2026"
+   "updated": "Dec. 22, 2026"
   },
   "https://epoch.ai/data/frontier-lab-hiring": {
    "title": "Frontier Lab Hiring",
-   "updated": "Dec. 21, 2026"
+   "updated": "Dec. 22, 2026"
   },
   "https://epoch.ai/data/gpu-clusters": {
    "title": "GPU clusters",
