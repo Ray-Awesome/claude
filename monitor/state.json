@@ -1,5 +1,11 @@
 {
  "AI Incident Database": {
+  "02e778dc-206f-58ae-a399-c329cdfd4b2a": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1925",
+   "link": "https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/",
+   "title": "Vimm’s Lair downloads taken offline after hacker turns ROMs into malware"
+  },
   "061c7da4-c6c7-5f55-917f-fd1c188d5e1a": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
    "incident": "1921",
@@ -36,12 +42,6 @@
    "link": "https://www.parlament.gv.at/dokument/XXVII/AB/17229/imfname_1621805.pdf",
    "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17229/AB)"
   },
-  "13d06832-f196-55dd-9f8d-def3c2fe52e4": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://kispotlight.de/artikel/ki-agent-dringt-54-stunden-in-finanzinstitut-ein-und-erreicht-15-6-millionen-datensaetze",
-   "title": "KI-Agent dringt 54 Stunden in Finanzinstitut ein und erreicht 15,6 Millionen Datensätze"
-  },
   "14bde457-17d9-5b7e-91ef-f446d4888cec": {
    "date": "Sun, 27 Dec 2026 00:00:00 GMT",
    "incident": "1917",
@@ -53,6 +53,12 @@
    "incident": "1913",
    "link": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats",
    "title": "An AI-run attack on 25 financial targets cost about $30, Microsoft says"
+  },
+  "189acd70-0617-58ea-8982-a35dda163cf3": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1926",
+   "link": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque",
+   "title": "Crédit Mutuel Arkéa annonce avoir été victime d’une attaque"
   },
   "1c05eb1c-a082-5060-8f31-a88153d80ed7": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
@@ -71,6 +77,18 @@
    "incident": "1912",
    "link": "https://it.vcustatus.com/incidents/418662",
    "title": "Service Outage Reported for RamsCentral"
+  },
+  "23be149c-cd67-549f-8426-d5282cdfd9b4": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1925",
+   "link": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+   "title": "Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware"
+  },
+  "28e71c38-0ad7-5cfb-afb6-35021f83feb7": {
+   "date": "Wed, 30 Dec 2026 00:00:00 GMT",
+   "incident": "1923",
+   "link": "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz",
+   "title": "Cyberattacken: Jetzt trifft es die Vaudoise"
   },
   "2cfe4047-0410-56bf-9aab-c68cea1f02ed": {
    "date": "Sun, 27 Dec 2026 00:00:00 GMT",
@@ -95,6 +113,12 @@
    "incident": "1909",
    "link": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
    "title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms"
+  },
+  "3d4cfa93-e490-59ed-8c18-a5885e4a2ede": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1925",
+   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware"
   },
   "40d6e169-94b6-5567-bcbf-4c24f75444ca": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
@@ -186,6 +210,12 @@
    "link": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077d1y0h51fk4p.pdf",
    "title": "Kinatico closes investigation into cyber incident"
   },
+  "5ab42bdd-0fb0-533c-ad08-ec65be2eefe1": {
+   "date": "Wed, 30 Dec 2026 00:00:00 GMT",
+   "incident": "1924",
+   "link": "https://www.eqs-news.com/news/category/la-vaudoise-assurances-confrontee-a-un-vol-de-donnees/d0236286-2de2-4258-a425-1cb411b5a6b7_fr",
+   "title": "La Vaudoise Assurances confrontée à un vol de données"
+  },
   "5d112219-0996-5bae-93db-a2afa22a2842": {
    "date": "Sun, 27 Dec 2026 00:00:00 GMT",
    "incident": "1919",
@@ -198,23 +228,29 @@
    "link": "https://www.orlandohealth.com/updates",
    "title": "Cyber Event"
   },
+  "5e3ed89c-8f00-5031-90b6-2a37d55f719b": {
+   "date": "Wed, 30 Dec 2026 00:00:00 GMT",
+   "incident": "1923",
+   "link": "https://hacked.com/news/vaudoise-ai-agents-data-theft/",
+   "title": "Swiss insurer Vaudoise says hackers used AI agents to steal customer data, including bank details"
+  },
   "636114e2-759b-5cf8-bc40-548b152b4062": {
    "date": "Sun, 27 Dec 2026 00:00:00 GMT",
    "incident": "1918",
    "link": "https://www.amnesty.at/aus-dem-magazin/kommentar-wenn-ein-gesicht-zum-verdacht-wird/",
    "title": "Kommentar: Wenn ein Gesicht zum Verdacht wird"
   },
+  "67736f21-7de0-5418-9441-18af4f0959c2": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1925",
+   "link": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
+   "title": "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack"
+  },
   "69e16656-aa01-50f3-8a09-efb4b146220f": {
    "date": "Sat, 26 Dec 2026 00:00:00 GMT",
    "incident": "1914",
    "link": "https://www.wbrc.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/",
    "title": "Owner of multiple Alabama hospitals takes some IT systems offline after cyberattack"
-  },
-  "6a8699a3-2888-599e-a353-4e5e30d41a59": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
-   "title": "AI Agent Breaks Into Financial Firm and Accesses 15.6 Million Records in 54 Hours"
   },
   "6b1ae91e-1b67-5085-9c2e-c0c6834b0762": {
    "date": "Sat, 26 Dec 2026 00:00:00 GMT",
@@ -227,12 +263,6 @@
    "incident": "1920",
    "link": "https://www.iberley.es/noticias/sancionan-un-abogado-uso-negligente-ia-36075",
    "title": "Sancionan a un abogado por el uso negligente de la IA"
-  },
-  "712baa30-3496-5c72-80cc-b1d7b1a06c00": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://pasqualepillitteri.it/news/42554/agente-ia-hacker-finanziaria-group-ib",
-   "title": "Agente IA hacker per 54 ore in una finanziaria, Group-IB svela i log"
   },
   "72269f4f-23dd-5bde-a211-a70482d41392": {
    "date": "Sat, 26 Dec 2026 00:00:00 GMT",
@@ -251,6 +281,12 @@
    "incident": "1912",
    "link": "https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-nomios-soc-findings-guidance/",
    "title": "Ivanti ITSM incident: Nomios SOC findings and guidance"
+  },
+  "872f8b95-0316-5094-8f25-b15882120993": {
+   "date": "Wed, 30 Dec 2026 00:00:00 GMT",
+   "incident": "1923",
+   "link": "https://www.lematin.ch/story/cyberattaque-la-vaudoise-assurances-victime-d-un-vol-de-donnees-par-ia-103690233",
+   "title": "Cyberattaque chez la Vaudoise: des données sensibles dérobées par IA"
   },
   "873cd39b-4614-5764-a2e4-ce35ae77129c": {
    "date": "Sun, 27 Dec 2026 00:00:00 GMT",
@@ -294,17 +330,17 @@
    "link": "https://washingtonstatestandard.com/2026/12/17/thousands-in-wa-other-states-denied-procedures-under-medicares-new-ai-reviews/",
    "title": "Thousands in WA, other states denied procedures under Medicare’s new AI reviews"
   },
-  "9725a5b7-5102-5c35-8985-cd5c99841a23": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "",
-   "link": "https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452",
-   "title": "OpenAI agents went the long way round for UN data"
-  },
   "97a23c7c-3d4d-5983-bce5-448b5deff7cf": {
    "date": "Sat, 26 Dec 2026 00:00:00 GMT",
    "incident": "1912",
    "link": "https://expel.com/blog/ivanti-itsm-incident-entra-app-access/",
    "title": "Ivanti ITSM cloud incident: Entra app access via shared secrets"
+  },
+  "983b4094-900b-54e4-97cf-370f22f3b8df": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1925",
+   "link": "https://comicbookclique.com/gamingnews/vimmslairreturns",
+   "title": "Vimm’s Lair Restores The Vault After AI Cyberattack, Warns Message Board Users to Change Passwords"
   },
   "99329113-d636-5c6c-98ef-44ba424835cb": {
    "date": "Sat, 26 Dec 2026 00:00:00 GMT",
@@ -324,29 +360,11 @@
    "link": "https://www.parlament.gv.at/dokument/XXVII/J/17798/fnameorig_1609765.html",
    "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17798/J)"
   },
-  "9e25c62a-ee2e-5159-b90c-031f42e87c2c": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
-   "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks"
-  },
   "9f915296-4bbc-5468-bba6-f1b4b3647588": {
    "date": "Sat, 26 Dec 2026 00:00:00 GMT",
    "incident": "1913",
    "link": "https://www.unite.ai/microsoft-details-agentic-attack-costs-and-operational-failures/",
    "title": "Microsoft Details Agentic Attack Costs and Operational Failures"
-  },
-  "a1d93e7d-9a57-5ceb-91da-7a834f13d91b": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://guiadeti.com.br/noticias/agente-ia-invasao-financeira-sul-americana-54-horas/",
-   "title": "Agente de IA é usado em invasão com acesso potencial a 15,6 milhões de registros"
-  },
-  "a2499137-8ce8-5f4c-9b30-cce0b60892c2": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
-   "title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records"
   },
   "a4e9ac13-f8ee-5fea-994c-a44c7d875e08": {
    "date": "Sat, 26 Dec 2026 00:00:00 GMT",
@@ -371,6 +389,12 @@
    "incident": "1915",
    "link": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
    "title": "Coles breach believed to be Australia's first known AI-assisted hack, had wider impact than reported"
+  },
+  "b3836b7c-37c4-5d50-bc37-645211f5e9ee": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1925",
+   "link": "https://vimm.net/news",
+   "title": "Vimm's Lair: News"
   },
   "b3eb3f01-43b5-569c-a65b-e9e4bff00bb9": {
    "date": "Sat, 26 Dec 2026 00:00:00 GMT",
@@ -426,12 +450,6 @@
    "link": "https://www.hallattorneys.com/dockets/orlando-health/01-complaint.pdf",
    "title": "Schelmety v. Orlando Health, Inc. — Class Action Complaint"
   },
-  "c52ed193-bafc-52e8-b589-99dee41df5b8": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://sempreupdate.com.br/agente-ia-invasao-financeira-milhoes-registros/",
-   "title": "Agente de IA atua por 54 horas em financeira sul-americana e alcança 15,6 milhões de registros"
-  },
   "c6605921-9e2a-5cc6-9c42-62f562664843": {
    "date": "Sun, 27 Dec 2026 00:00:00 GMT",
    "incident": "1919",
@@ -443,12 +461,6 @@
    "incident": "1919",
    "link": "https://oe1.orf.at/programm/20250919/807463/Wenn-eine-KI-unsere-Gesichter-scannt",
    "title": "Wenn eine KI unsere Gesichter scannt"
-  },
-  "cc368968-cb7a-5c52-9917-e1e80367a6ef": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://tecnologiageek.com/agente-de-ia-registros-financieros/",
-   "title": "Agente de IA contó 15,6 millones de registros financieros"
   },
   "ccd865b7-419a-5f70-81ca-44b341ac7271": {
    "date": "Sun, 27 Dec 2026 00:00:00 GMT",
@@ -498,11 +510,11 @@
    "link": "https://news.delaware.gov/2026/12/17/consumer-alert-allstate-insurance-co-service-interruptions-and-claims-assistance/",
    "title": "Consumer Alert: Allstate Insurance Co. Service Interruptions and Claims Assistance"
   },
-  "e2a072ec-df7e-5673-b2cd-0a5c00d4ae01": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://www.ians.com/news/ai-agent-spent-54-hours-inside-financial-firm-reached-15-6-million-records",
-   "title": "AI Agent Spent 54 Hours Inside Financial Firm, Reached 15.6 Million Records"
+  "e63dcf99-1fd5-5a74-b915-3e021ea68b65": {
+   "date": "Wed, 30 Dec 2026 00:00:00 GMT",
+   "incident": "1923",
+   "link": "https://www.swissinfo.ch/ita/anche-vaudoise-vittima-degli-hacker%2c-rubati-dati-personali/92585255",
+   "title": "Anche Vaudoise vittima degli hacker, rubati dati personali"
   },
   "e7d0631f-88bf-5fd9-b0b4-5e9f392ccdd5": {
    "date": "Sat, 26 Dec 2026 00:00:00 GMT",
@@ -564,12 +576,6 @@
    "link": "https://se.linkedin.com/posts/fredriklindros_okej-det-h%C3%A4r-%C3%A4r-anledningen-till-att-jag-activity-7541427404926287872-Bm0F",
    "title": "Okej, det här är anledningen till att jag valde att berätta öppet för Breakit och Emil om intrånget hos Norce förra veckan."
   },
-  "f5d22a35-6f97-5424-88df-3ff624004fde": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://www.foliodefence.com/blog/an-ai-agent-spent-54-hours-inside-a-lender-its-files-show-what-the-human-kept/",
-   "title": "An AI agent spent 54 hours inside a lender. Its files show what the human kept for itself"
-  },
   "f609c695-a897-508c-8990-fcee2740eb65": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
    "incident": "1921",
@@ -588,12 +594,6 @@
    "link": "https://www.drinkstrade.com.au/news/coles-group-investigates-cybersecurity-incident/",
    "title": "Coles Group investigates cybersecurity incident"
   },
-  "fc86a1a1-1d47-5bbc-bab3-adfd019a92fd": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://effectstory.com/en/articles/group-ib-ai-agent-54-hour-intrusion-south-american-lender",
-   "title": "Group-IB traces AI agent's 54-hour break-in at a lender"
-  },
   "fdb9f7e1-d449-5b52-9e54-0ffa1369e5a8": {
    "date": "Sun, 27 Dec 2026 00:00:00 GMT",
    "incident": "1918",
@@ -604,7 +604,7 @@
  "Epoch AI data": {
   "https://epoch.ai/benchmarks": {
    "title": "Capabilities & benchmarking",
-   "updated": "Dec. 31, 2026"
+   "updated": "Jan. 1, 2027"
   },
   "https://epoch.ai/data/ai-chip-components": {
    "title": "AI chip components",
@@ -620,7 +620,7 @@
   },
   "https://epoch.ai/data/ai-chip-sales": {
    "title": "AI chip sales",
-   "updated": "Dec. 30, 2026"
+   "updated": "Dec. 31, 2026"
   },
   "https://epoch.ai/data/ai-chip-users": {
    "title": "AI chip users",
@@ -632,11 +632,11 @@
   },
   "https://epoch.ai/data/ai-data-centers": {
    "title": "AI data centers",
-   "updated": "Dec. 31, 2026"
+   "updated": "Jan. 1, 2027"
   },
   "https://epoch.ai/data/ai-models": {
    "title": "AI models",
-   "updated": "Dec. 29, 2026"
+   "updated": "Dec. 31, 2026"
   },
   "https://epoch.ai/data/ai-research-use": {
    "title": "AI use in research",
@@ -652,11 +652,11 @@
   },
   "https://epoch.ai/data/cve": {
    "title": "Cyber vulnerabilities",
-   "updated": "Dec. 31, 2026"
+   "updated": "Jan. 1, 2027"
   },
   "https://epoch.ai/data/frontier-lab-hiring": {
    "title": "Frontier Lab Hiring",
-   "updated": "Dec. 31, 2026"
+   "updated": "Jan. 1, 2027"
   },
   "https://epoch.ai/data/gpu-clusters": {
    "title": "GPU clusters",
@@ -664,7 +664,7 @@
   },
   "https://epoch.ai/data/machine-learning-hardware": {
    "title": "Machine learning hardware",
-   "updated": "Dec. 11, 2026"
+   "updated": "Dec. 31, 2026"
   },
   "https://epoch.ai/data/model-similarity": {
    "title": "Model similarity",
