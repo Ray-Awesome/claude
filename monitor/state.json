@@ -1,5 +1,11 @@
 {
  "AI Incident Database": {
+  "0054e938-ab35-5373-9a3e-613a80e9bae6": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1928",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-flags-cisco-broadworks-flaw-as-actively-exploited-in-attacks/",
+   "title": "CISA flags Cisco BroadWorks flaw as actively exploited in attacks"
+  },
   "02e778dc-206f-58ae-a399-c329cdfd4b2a": {
    "date": "Thu, 31 Dec 2026 00:00:00 GMT",
    "incident": "1925",
@@ -18,41 +24,29 @@
    "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-to-pay-agents-up-to-15000-each-after-weeklong-outage-600191.aspx",
    "title": "Allstate to pay agents up to $15,000 each after week-long outage"
   },
-  "09062d72-3eb3-5731-9485-5ba56ef899be": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1913",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-   "title": "Behind the prompts: What agentic attackers’ own conversations reveal"
-  },
   "0bd0902a-808d-5f3d-8bfd-6ef2dfaece83": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
    "incident": "1922",
    "link": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1515877",
    "title": "Attack drabbar Teknikmagasinet – uppgifter läckta"
   },
-  "0cb95874-68c3-5542-b141-ed2190529e7a": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1914",
-   "link": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
-   "title": "US hospital group Orlando Health believes it has contained an AI attack"
+  "12586dd6-5fbe-590b-a406-0e9258feb9cb": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1935",
+   "link": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/",
+   "title": "HelloFresh Joins Growing List of Brands Hit by Hackers"
   },
-  "0d2aaeed-4395-5f58-920c-35436f3213e6": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1919",
-   "link": "https://www.parlament.gv.at/dokument/XXVII/AB/17229/imfname_1621805.pdf",
-   "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17229/AB)"
+  "158ac76e-1e61-5998-bef5-83b4f378ec47": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1929",
+   "link": "https://rogueaitracker.com/incidents/transluce-french-gift-card-server-intrusion/",
+   "title": "Attacker used encoded pages to enter French gift-card back office"
   },
-  "14bde457-17d9-5b7e-91ef-f446d4888cec": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1917",
-   "link": "https://www.rsi.ch/info/svizzera/Svitto-azienda-perde-milioni-a-causa-di-truffatori-telefonici--3438249.html",
-   "title": "Svitto, azienda perde milioni a causa di truffatori telefonici"
-  },
-  "1712e013-4c8a-569c-a429-c35e288a9913": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1913",
-   "link": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats",
-   "title": "An AI-run attack on 25 financial targets cost about $30, Microsoft says"
+  "17ab6608-afef-5ff6-b627-1728ccfff131": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1929",
+   "link": "https://transluce.org/investigations/department-of-labor-compromise",
+   "title": "Incident Investigation: U.S. Department of Labor Website Compromised, Two Private Companies Hacked by AI Agents"
   },
   "189acd70-0617-58ea-8982-a35dda163cf3": {
    "date": "Thu, 31 Dec 2026 00:00:00 GMT",
@@ -66,18 +60,6 @@
    "link": "https://www.allstatenewsroom.com/news/allstate-statement-on-customer-service-availability/",
    "title": "Allstate Statement on Customer Service Availability"
   },
-  "1df66f9d-32a3-584e-bb7d-cddfc4753e7b": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1912",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access"
-  },
-  "2148fc47-2081-52e2-9f76-2a0ae09b9a5e": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1912",
-   "link": "https://it.vcustatus.com/incidents/418662",
-   "title": "Service Outage Reported for RamsCentral"
-  },
   "23be149c-cd67-549f-8426-d5282cdfd9b4": {
    "date": "Thu, 31 Dec 2026 00:00:00 GMT",
    "incident": "1925",
@@ -90,29 +72,59 @@
    "link": "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz",
    "title": "Cyberattacken: Jetzt trifft es die Vaudoise"
   },
-  "2cfe4047-0410-56bf-9aab-c68cea1f02ed": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1918",
-   "link": "https://epicenter.works/content/keine-rechtsgrundlage-kein-problem-polizei-kaempft-um-ihre-gesichtserkennung",
-   "title": "Keine Rechtsgrundlage, kein Problem? Polizei kämpft um ihre Gesichtserkennung"
+  "29aa8b65-8bea-5683-9dcc-d6f475a9ba91": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1933",
+   "link": "https://www.mdr.de/nachrichten/sachsen/deepfakes-anlagebetrug-polizei-,ki-cyberkriminalitaet-100.html",
+   "title": "KI macht Anlagebetrug glaubwürdiger: Polizei warnt vor Deepfakes"
   },
-  "2e0c7dd5-0be1-5a15-83eb-4e986f93f9fc": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1911",
-   "link": "https://delbene.house.gov/news/documentsingle.aspx?DocumentID=4363",
-   "title": "DelBene, Patients, Providers Raise Alarm About Medicare AI Denial Experiment"
+  "2ac62692-2969-507a-a70e-07bdf6104d3d": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1930",
+   "link": "https://www.3cat.cat/3catinfo/10000-cotxes-sense-matricular-pel-ciberatac-a-la-dgt-com-sha-fet-latac-i-com-han-enxampat-el-sospitos/noticia/3447616/",
+   "title": "10.000 cotxes sense matricular pel ciberatac a la DGT: com s'ha fet l'atac i com han enxampat el sospitós"
   },
-  "343afc6e-2655-5770-a9fa-11aa3c5b2417": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1920",
-   "link": "https://websitedc.s3.amazonaws.com/documents/1771188875411.pdf",
-   "title": "Auto de 10 de febrero de 2026, recurso de apelación 140/2025"
+  "31e03c95-99f5-5282-9ff5-fe9a1a364b69": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/",
+   "title": "UK pensions department says cyberattack hit services, payments unaffected"
   },
-  "39be6a18-b564-5993-b1d9-520e26463d79": {
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "incident": "1909",
-   "link": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
-   "title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms"
+  "32d5a79a-8aba-59cd-a682-7014992ab91c": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1927",
+   "link": "https://bitlifemedia.com/2026/12/un-ciberataque-con-inteligencia-artificial-expone-mas-de-737-000-tarjetas-bancarias-con-espana-entre-los-paises-mas-afectados/",
+   "title": "Un ciberataque con inteligencia artificial expone más de 737.000 tarjetas bancarias, con España entre los países más afectados"
+  },
+  "338b3bed-735d-5db7-b2e4-23259794fab9": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1927",
+   "link": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+   "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms"
+  },
+  "38988e36-19a6-547d-a4bf-4f9c921e3c4b": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1934",
+   "link": "https://www.cyberversicherung.ch/news/transa-cyberangriff-geschenkkarten-kundendaten-2026/",
+   "title": "Transa gehackt: Codes von Geschenkkarten und Kundendaten möglicherweise gestohlen"
+  },
+  "3942e91b-68ee-5dc4-8eb8-602937c26503": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://www.reuters.com/world/uk/uk-pensions-department-deploys-extra-staff-cope-with-cyberattack-fallout-2026-11-30/",
+   "title": "UK PM Burnham says pensions department cyberattack enabled by AI tools"
+  },
+  "3b663645-2ef7-569d-970a-b9054569c01d": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1933",
+   "link": "https://www.bild.de/regional/sachsen/deepfake-gefaelschtes-video-mit-markus-lanz-bringt-frau-um-million-6a4b968fbfe786e9bb64cd43",
+   "title": "Frau verliert eine Million Euro wegen KI-Video von Lanz"
+  },
+  "3ba7a0bb-c3e6-5cca-8b61-159c3dab2788": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1936",
+   "link": "https://promptovna.cz/clanky/utok-na-cvut-ai-agenti-co-si-z-toho-vzit/",
+   "title": "Útok na ČVUT měl nejspíš na svědomí AI agent. Co se stalo a co si z toho vzít"
   },
   "3d4cfa93-e490-59ed-8c18-a5885e4a2ede": {
    "date": "Thu, 31 Dec 2026 00:00:00 GMT",
@@ -126,29 +138,41 @@
    "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
    "title": "Allstate’s website is down again, while agents complain of continued outages"
   },
-  "41f31ef0-f130-5352-a892-1e26564a240c": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1914",
-   "link": "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft",
-   "title": "Orlando Health cyberattack disrupts care, patient claims, as lawsuits allege data theft"
+  "41eed91f-3a7d-5827-8bca-cd859c4d92a8": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1926",
+   "link": "https://www.arabnews.com/finance/french-bank-hit-by-100m-cyber-attack-recovers-some-funds-3010228",
+   "title": "French bank hit by €100m cyber attack recovers some funds"
   },
-  "42426b11-d15f-5ed2-a8b6-39b3591a9096": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1912",
-   "link": "https://uwm.edu/outages/list/ivanti-neurons-global-outage/",
-   "title": "Ivanti Neurons Global Outage"
+  "44cbd2fa-787d-52b5-add1-cc65f9417c8e": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1926",
+   "link": "https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/cma_amendement_semestriel_2025_eng_n2_20261120.pdf",
+   "title": "SECOND AMENDMENT TO THE 2025 UNIVERSAL REGISTRATION DOCUMENT"
   },
-  "45354b2d-5b04-5e5c-be5e-6b42d47db4d9": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1915",
-   "link": "https://www.abc.net.au/news/2026-11-16/coles-investigates-cybersecurity-breach-but-little-detail/107390824",
-   "title": "Supermarket group Coles investigates cybersecurity incident but provides little detail"
+  "45d02e20-b688-5661-bff6-2db8c6fd7d38": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1928",
+   "link": "https://www.infosecurity-magazine.com/news/operation-snowball-ai-telecom/",
+   "title": "Jailbroken AI Agent Ran Two-Week Attack on European Telecom"
   },
-  "49a7c469-8031-547b-b798-16f18aadfb8a": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1917",
-   "link": "https://www.bacs.admin.ch/en/26w4-en",
-   "title": "Week 4: \"Urgent money transfer\" – CEO fraud remains a persistent threat to SMEs"
+  "45e56952-3865-5f7f-a07f-b322618258c8": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1926",
+   "link": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
+   "title": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final"
+  },
+  "46602279-851e-51f1-af92-75fc44a00073": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://www.thetimes.com/uk/technology-uk/article/ai-hacking-tool-artex-cyberattack-dwp-2vz553nrr",
+   "title": "AI hacking tool blamed for cyberattack on the DWP"
+  },
+  "47ec7688-f42d-5a28-a867-8749d9db1ca1": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline",
+   "title": "Investigation underway into DWP cyber incident as services taken offline"
   },
   "4acb8385-ddc1-5be7-85d6-f11f513d2ca6": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
@@ -156,23 +180,23 @@
    "link": "https://www.europapress.es/galicia/noticia-tsxg-abre-pieza-mala-fe-procesal-contra-abogado-uso-verificar-ia-recurso-20260604160522.html",
    "title": "El TSXG abre una pieza por \"mala fe procesal\" contra un abogado por el uso sin verificar de IA en un recurso"
   },
-  "4afe7c91-7c1a-5168-9f26-5aba0fec3d2e": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1920",
-   "link": "https://efe.com/canarias/2026-02-13/multan-con-420-euros-a-un-abogado-que-incluyo-en-un-recurso-48-citas-de-sentencias-inventadas-por-la-ia/",
-   "title": "Multan con 420 euros a un abogado que incluyó en un recurso 48 citas de sentencias inventadas por una inteligencia artificial"
+  "518657da-7021-5736-854a-7983cf888d9d": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1928",
+   "link": "https://connect.securonix.com/threat-research-intelligence-62/securonix-threatwatch-monthly-intelligence-insights-november-2026-695",
+   "title": "Securonix ThreatWatch Monthly Intelligence Insights – November 2026"
+  },
+  "529c135b-9130-5611-bce1-db74c2ec4d75": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "title": "Temporary disruption to some DWP online services"
   },
   "52ad27b4-e084-50af-b56a-f8f210f31922": {
    "date": "Sun, 27 Dec 2026 00:00:00 GMT",
    "incident": "1916",
    "link": "https://www.threatintel.co.nz/kinatico-cyber-incident-personal-information-of-320-individuals-accessed-after-ai-agent-activity/",
    "title": "Kinatico Cyber Incident: Personal Information of 320 Individuals Accessed After AI-Agent Activity"
-  },
-  "537ffc4d-fef7-5aa2-b372-ddc677f1736d": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1918",
-   "link": "https://epicenter.works/content/dsb-erklaert-einsatz-von-gesichtserkennung-durch-polizei-fuer-rechtswidrig",
-   "title": "DSB erklärt Einsatz von Gesichtserkennung durch Polizei für rechtswidrig"
   },
   "54a13739-715f-5a50-ab66-53bdefdbaa58": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
@@ -186,23 +210,17 @@
    "link": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
    "title": "Allstate suffers multiday tech outage ahead of Thanksgiving"
   },
-  "55349788-ac0e-54ae-bf61-9d469f4fb96a": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1916",
-   "link": "https://stockwirex.com/asx-stock-news/tech-ai/kyp-kinatico-cyber-incident-investigation-december-2026/",
-   "title": "Kinatico Closes Its Cyber Probe and Brings Cited Back Online"
-  },
   "55ae30d5-ae37-53a7-b9ee-6cd6a4382ede": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
    "incident": "1922",
    "link": "https://rum21.dixa.help/no/article/ffc583-information-about-a-data-breach-at-our-e-commerce-platform-provider",
    "title": "Information about a data breach at our e-commerce platform provider"
   },
-  "5977b096-ed53-55d7-ac6b-2aab5b2154e6": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1920",
-   "link": "https://www.europapress.es/islas-canarias/noticia-tsjc-investigara-si-abogado-cito-sentencias-inexistentes-sugeridas-inteligencia-artificial-20260105121729.html",
-   "title": "El TSJC investigará si un abogado citó sentencias inexistentes sugeridas por inteligencia artificial"
+  "56645413-2d2a-5a28-9049-e53dcd74decf": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1926",
+   "link": "https://www.leparisien.fr/faits-divers/la-cyberattaque-avait-concerne-une-centaine-de-millions-deuros-neuf-jeunes-adultes-mis-en-examen-dans-laffaire-credit-mutuel-arkea-21-12-2026-TDWAFBQB2RDN3D3W3CFVWBNVV4.php",
+   "title": "La cyberattaque avait concerné « une centaine de millions d’euros », neuf jeunes adultes mis en examen dans l’affaire Crédit Mutuel Arkéa"
   },
   "59c2b12b-074d-576b-960f-01d307a7f820": {
    "date": "Sun, 27 Dec 2026 00:00:00 GMT",
@@ -216,29 +234,23 @@
    "link": "https://www.eqs-news.com/news/category/la-vaudoise-assurances-confrontee-a-un-vol-de-donnees/d0236286-2de2-4258-a425-1cb411b5a6b7_fr",
    "title": "La Vaudoise Assurances confrontée à un vol de données"
   },
-  "5d112219-0996-5bae-93db-a2afa22a2842": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1919",
-   "link": "https://www.parlament.gv.at/dokument/XXVII/AB/18380/imfname_1652923.pdf",
-   "title": "Folgeanfrage: Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (18380/AB)"
-  },
-  "5df07656-9b0e-59f2-be9b-060dac06076f": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1914",
-   "link": "https://www.orlandohealth.com/updates",
-   "title": "Cyber Event"
-  },
   "5e3ed89c-8f00-5031-90b6-2a37d55f719b": {
    "date": "Wed, 30 Dec 2026 00:00:00 GMT",
    "incident": "1923",
    "link": "https://hacked.com/news/vaudoise-ai-agents-data-theft/",
    "title": "Swiss insurer Vaudoise says hackers used AI agents to steal customer data, including bank details"
   },
-  "636114e2-759b-5cf8-bc40-548b152b4062": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1918",
-   "link": "https://www.amnesty.at/aus-dem-magazin/kommentar-wenn-ein-gesicht-zum-verdacht-wird/",
-   "title": "Kommentar: Wenn ein Gesicht zum Verdacht wird"
+  "5f06fbeb-3bbd-5dfe-a8e4-a10fd253cf5b": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1935",
+   "link": "https://frenchbreaches.com/alertes/hellofresh-cyberattaque-ia-fuite-donnees-clients-france-my1jd2exba2nu312",
+   "title": "Cyberattaque chez HelloFresh : les pirates ont utilisé l’intelligence artificielle pour accéder aux données des clients"
+  },
+  "65acbb2c-3ced-5b60-8cbe-50dbe648b152": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1929",
+   "link": "https://auditcommons.org/news/transluce-agent-compromise-investigations/",
+   "title": "Transluce Reports Code Ran on a U.S. Labor Department Web Server and Two Company Servers, and Judges AI Agents Likely in the Company Cases"
   },
   "67736f21-7de0-5418-9441-18af4f0959c2": {
    "date": "Thu, 31 Dec 2026 00:00:00 GMT",
@@ -246,41 +258,59 @@
    "link": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
    "title": "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack"
   },
-  "69e16656-aa01-50f3-8a09-efb4b146220f": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1914",
-   "link": "https://www.wbrc.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/",
-   "title": "Owner of multiple Alabama hospitals takes some IT systems offline after cyberattack"
+  "6859244c-1065-5fe3-825c-2337e9d2ad0e": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1932",
+   "link": "https://www.cbc.ca/news/canada/manitoba/river-east-transcona-school-division-harassment-9.7256944",
+   "title": "Teacher feels 'violated' after she says student sent AI-made nude images of her for months"
   },
-  "6b1ae91e-1b67-5085-9c2e-c0c6834b0762": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1912",
-   "link": "https://www.obsidiansecurity.com/incident-watch/ivanti-integration-suspicious-client-secret-sign-ins-in-multiple-customer-tenants",
-   "title": "Ivanti Integration: Suspicious Client Secret Sign-Ins In Multiple Customer Tenants"
+  "6a45540e-d119-5a1a-8ac5-58be27126d94": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1927",
+   "link": "https://ciberseguridad.blog/tarjetas-robadas-strix-cairn-espana/",
+   "title": "Agentes de IA roban 737.793 tarjetas y España es el país más afectado"
   },
-  "6ed54fbc-487d-52d0-9561-17bb962b0dd9": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1920",
-   "link": "https://www.iberley.es/noticias/sancionan-un-abogado-uso-negligente-ia-36075",
-   "title": "Sancionan a un abogado por el uso negligente de la IA"
+  "6c05d87f-dff9-5a59-b1ff-5551b55ce5d5": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1927",
+   "link": "https://securityaffairs.com/204347/cyber-crime/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html",
+   "title": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks"
   },
-  "72269f4f-23dd-5bde-a211-a70482d41392": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1913",
-   "link": "https://www.opensecurity.es/microsoft-conversaciones-atacantes-agentes-ia-artex-robo-registros-financieros/",
-   "title": "19,25 millones de registros en nueve minutos: Microsoft lee las conversaciones de los atacantes con sus agentes de IA"
+  "719c0d6d-a334-5d6e-bd3e-9f6691a66608": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51594",
+   "title": "Department for Work and Pensions: Cybersecurity"
   },
-  "82bf8081-5d7b-52d2-bec4-c5a4678cd9f3": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1919",
-   "link": "https://www.parlament.gv.at/dokument/XXVII/AB/18378/imfname_1652916.pdf",
-   "title": "Folgeanfrage: Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (18378/AB)"
+  "7553f177-996e-58b9-b60f-9b5189b62cf5": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://committees.parliament.uk/publications/56186/standard/pdf/",
+   "title": "Update on restoration of DWP services"
   },
-  "87216449-af3d-5b7c-8bf7-86b1383a9eed": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1912",
-   "link": "https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-nomios-soc-findings-guidance/",
-   "title": "Ivanti ITSM incident: Nomios SOC findings and guidance"
+  "7bb98267-5721-595d-abda-a59c89e20578": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1929",
+   "link": "https://postcutoff.com/e/2026-12-18-transluce-labor-department-server-two-companies-hacked-suspected-ai-agents/",
+   "title": "Somebody ran code on a server of the US Labor Department. Was it an AI?"
+  },
+  "7bdfad58-0ba8-5da2-9b70-efa405fb47aa": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1927",
+   "link": "https://hackread.com/ai-cybercrime-campaign-stole-payment-card-numbers/",
+   "title": "AI-Assisted Cybercrime Campaign Stole 737,793 Payment Card Numbers"
+  },
+  "85a3df46-e7ea-5037-82ea-c519c288c1f6": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1926",
+   "link": "https://live.euronext.com/en/financial-news/french-bank-credit-mutuel-arkea-says-eu100-million-missing-after-cyberattack",
+   "title": "French bank Credit Mutuel Arkea says €100 million missing after cyberattack"
+  },
+  "871757d5-7d19-5344-947d-1fc13ed64606": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+   "title": "Universal credit online platform available again after DWP hack"
   },
   "872f8b95-0316-5094-8f25-b15882120993": {
    "date": "Wed, 30 Dec 2026 00:00:00 GMT",
@@ -288,11 +318,11 @@
    "link": "https://www.lematin.ch/story/cyberattaque-la-vaudoise-assurances-victime-d-un-vol-de-donnees-par-ia-103690233",
    "title": "Cyberattaque chez la Vaudoise: des données sensibles dérobées par IA"
   },
-  "873cd39b-4614-5764-a2e4-ce35ae77129c": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1917",
-   "link": "https://www.biometricupdate.com/202601/deepfake-voice-fraud-dupes-swiss-businessman-into-transferring-millions",
-   "title": "Deepfake voice fraud dupes Swiss businessman into transferring millions"
+  "87f97c60-6b24-5745-8c68-a4ef4e8d12e0": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1935",
+   "link": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+   "title": "HelloFresh says some customer information accessed in AI cyberattack"
   },
   "8c435c0a-e7a3-5b17-956a-2a1fe0264338": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
@@ -300,41 +330,17 @@
    "link": "https://www.okhouse.gov/posts/news-20261125_1",
    "title": "Sneed, Adams Urge Allstate to Protect Policyholders Amid Outage"
   },
-  "8c984336-2bfe-552a-a2a6-779f4de6b54b": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1914",
-   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+  "9550d7e5-c59c-5f74-ac0b-203f83ce2d4c": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1936",
+   "link": "https://ciad.cz/blog/cvut-musela-po-utoku-na-deset-dni-odstavit-it-systemy/",
+   "title": "ČVUT muselo po útoku na deset dní odstavit IT systémy"
   },
-  "8d3b46e1-4e31-5b67-983d-48cbad0bd959": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1919",
-   "link": "https://www.derstandard.at/story/3000000215580/kampf-um-entschaedigung-nach-fehler-der-gesichtserkennung",
-   "title": "Kampf um Entschädigung nach Fehler der Gesichtserkennung"
-  },
-  "8e1a6168-dc23-5d28-ae3c-e7d543fd22ec": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1915",
-   "link": "https://ia.acs.org.au/article/2026/coles-launches-investigation-into-cyber-incident.html",
-   "title": "Coles launches investigation into cyber incident"
-  },
-  "9147abfb-6419-5808-9dfe-90a7d0ee0835": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1911",
-   "link": "https://www.medicaleconomics.com/view/medicare-wiser-prior-authorizations-needed-congress-prior-authorization-lawmakers-say",
-   "title": "Medicare WISeR prior authorizations needed Congress’ prior authorization, lawmakers say"
-  },
-  "96fe6985-34ab-510a-b6d9-f9e9185bb232": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1911",
-   "link": "https://washingtonstatestandard.com/2026/12/17/thousands-in-wa-other-states-denied-procedures-under-medicares-new-ai-reviews/",
-   "title": "Thousands in WA, other states denied procedures under Medicare’s new AI reviews"
-  },
-  "97a23c7c-3d4d-5983-bce5-448b5deff7cf": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1912",
-   "link": "https://expel.com/blog/ivanti-itsm-incident-entra-app-access/",
-   "title": "Ivanti ITSM cloud incident: Entra app access via shared secrets"
+  "9566c04d-2344-5a1a-8d81-560e30f19beb": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1936",
+   "link": "https://www.lupa.cz/aktuality/cvut-celi-kybernetickemu-utoku-doplatilo-na-kritickou-chybu-v-php/",
+   "title": "ČVUT čelilo kybernetickému útoku, hackeři nejspíš s využitím AI zneužili zranitelnost v PHP [AKTUALIZACE]"
   },
   "983b4094-900b-54e4-97cf-370f22f3b8df": {
    "date": "Thu, 31 Dec 2026 00:00:00 GMT",
@@ -342,53 +348,53 @@
    "link": "https://comicbookclique.com/gamingnews/vimmslairreturns",
    "title": "Vimm’s Lair Restores The Vault After AI Cyberattack, Warns Message Board Users to Change Passwords"
   },
-  "99329113-d636-5c6c-98ef-44ba424835cb": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1914",
-   "link": "https://mynews13.com/fl/orlando/news/2026/12/23/orlando-health-offers-few-answers-as-cyber-event-stretches-into-third-day",
-   "title": "Orlando Health offers few answers as 'cyber event' stretches into 3rd day"
+  "98dbd1c7-e60b-551e-a5a7-b9488ff81e2a": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1930",
+   "link": "https://www.interior.gob.es/opencms/es/detalle/articulo/COMUNICADO-DGT-CIBERINCIDENCIA/",
+   "title": "COMUNICADO DGT - CIBERINCIDENCIA"
   },
-  "9b728ea7-c683-5f2f-8862-e0bfd35b5399": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1916",
-   "link": "https://www.reuters.com/legal/litigation/australian-cyber-breaches-mount-2026-2026-12-18/",
-   "title": "Australian companies grapple with cyber breaches in 2026"
+  "9afd7604-ca6e-56c4-a8fd-a544ef96eb28": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1930",
+   "link": "https://www.interior.gob.es/opencms/pdf/servicios-al-ciudadano/Resolucion_ampliacion_plazos_ciberincidente.pdf.pdf",
+   "title": "Resolución del director general de Tráfico, de 22 de diciembre de 2026, por la que se amplían los términos y plazos para todos los procedimientos cuya tramitación corresponde al organismo autónomo Jefatura Central de Tráfico como consecuencia de la suspensión temporal de los servicios motivada por un ciberincidente."
   },
-  "9d1759a6-0e6c-5164-8bd4-c6f0d026d8fe": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1919",
-   "link": "https://www.parlament.gv.at/dokument/XXVII/J/17798/fnameorig_1609765.html",
-   "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17798/J)"
+  "a13c2e5d-ced2-5f83-824d-fc375575765f": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://committees.parliament.uk/oralevidence/18397/html",
+   "title": "Oral evidence: Evidence from the Prime Minister, HC 695"
   },
-  "9f915296-4bbc-5468-bba6-f1b4b3647588": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1913",
-   "link": "https://www.unite.ai/microsoft-details-agentic-attack-costs-and-operational-failures/",
-   "title": "Microsoft Details Agentic Attack Costs and Operational Failures"
+  "a3d3b4d3-7b1c-587b-8c09-0bafaac0de2a": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1928",
+   "link": "https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign",
+   "title": "Operation Snowball: Inside an Autonomous AI Intrusion Campaign"
   },
-  "a4e9ac13-f8ee-5fea-994c-a44c7d875e08": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1914",
-   "link": "https://www.wftv.com/news/local/orlando-health-mychart-portal-back-online-patients-say-problems-persist/RN3YIEHWH5BILMFELW7ZB5EKUM/",
-   "title": "Orlando Health MyChart portal back online, but patients say problems persist"
+  "a57db19c-c4de-5622-b897-dea4da646969": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1930",
+   "link": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+   "title": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT"
   },
-  "a7407884-34ba-52f9-bef5-add85bcc138a": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1913",
-   "link": "https://www.all-about-security.de/offene-server-zeigen-wie-angreifer-mit-ki-agenten-arbeiten/",
-   "title": "Offene Server zeigen, wie Angreifer mit KI-Agenten arbeiten"
+  "aa8b6c9f-800c-5cce-a248-03dbdc10fb75": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1926",
+   "link": "https://www.boursorama.com/actualite-economique/actualites/arkea-le-president-decrit-une-cyberattaque-inedite-en-termes-de-sophistication-et-de-technicite-dc80c8822f39cc7b50ca81f0c601b730",
+   "title": "Arkéa : le président décrit une cyberattaque \"inédite en termes de sophistication\" et de \"technicité\""
   },
-  "a8153806-147b-5de4-98a8-b0bde5104438": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1912",
-   "link": "https://kb.wisc.edu/helpdesk/news.php?id=14483",
-   "title": "DoIT Help Desk - WiscIT Portal and Email Outage"
+  "ac64b2bb-e132-525c-87ba-5069aa62857d": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1932",
+   "link": "https://www.winnipegfreepress.com/breakingnews/2026/12/10/student-artificial-intelligence-nudes-deepfakes-retsd-teacher",
+   "title": "Former student pleads guilty in AI nudes case"
   },
-  "b3822e2b-96bb-594c-9775-eca2025823c2": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1915",
-   "link": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
-   "title": "Coles breach believed to be Australia's first known AI-assisted hack, had wider impact than reported"
+  "b26a51d1-6cca-5639-8d88-1a7652e6e135": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1928",
+   "link": "https://cert.europa.eu/publications/threat-intelligence/cb26-12",
+   "title": "Cyber Brief 26-12 - November 2026"
   },
   "b3836b7c-37c4-5d50-bc37-645211f5e9ee": {
    "date": "Thu, 31 Dec 2026 00:00:00 GMT",
@@ -396,17 +402,23 @@
    "link": "https://vimm.net/news",
    "title": "Vimm's Lair: News"
   },
-  "b3eb3f01-43b5-569c-a65b-e9e4bff00bb9": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1912",
-   "link": "https://status.ivanticloud.com/incidents/7s1snlgcr914",
-   "title": "Ivanti IT Service Management Down"
+  "b3d5802f-7696-5cd1-97c0-3b83af9673d5": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1932",
+   "link": "https://www.winnipegfreepress.com/breakingnews/2026/06/28/teen-charged-for-bombarding-city-teacher-with-disturbing-images",
+   "title": "Teen charged after Winnipeg teacher bombarded with disturbing images"
   },
-  "b4546c32-8ed3-533d-9e10-f39efacc8fc0": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1917",
-   "link": "https://www.srf.ch/news/schweiz/mittels-ki-zu-millionenbetrug-ki-stimme-betrug-schwyzer-unternehmer-verliert-millionen",
-   "title": "KI-Stimme-Betrug: Schwyzer Unternehmer verliert Millionen"
+  "b56c2c5b-b984-53b2-b3ee-73358fa657f7": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1927",
+   "link": "https://socradar.io/research/ai-agents-compromised-payment-processors-737793-cards/",
+   "title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached"
+  },
+  "b64b9207-dab5-51e4-8c25-8b8860d90b2d": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://www.arun.gov.uk/news-archive/dwp-cyberattack-update-for-arun-residents-10954/",
+   "title": "DWP cyber-attack: update for Arun residents"
   },
   "b7322f44-049e-5139-81e0-e090f07f8187": {
    "date": "Sun, 27 Dec 2026 00:00:00 GMT",
@@ -414,65 +426,35 @@
    "link": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf",
    "title": "Kinatico response to cyber incident"
   },
-  "b7639632-08f4-5167-9e29-12f3bc940a87": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1920",
-   "link": "https://www.iberley.es/jurisprudencia/sentencia-penal-tribunal-superior-justicia-sala-lo-civil-y-penal-20-12-25-840738701",
-   "title": "Sentencia Penal 126/2025 Tribunal Superior de Justicia de Canarias . Sala de lo Civil y Penal, Rec. 140/2025 de 20 de diciembre del 2025"
-  },
-  "b7c0944c-c99a-5811-a18a-d16465a23963": {
-   "date": "Mon, 21 Dec 2026 00:00:00 GMT",
-   "incident": "",
-   "link": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
-   "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs"
-  },
-  "b97ccbb4-deab-5a5b-8760-55c2800c7d83": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1914",
-   "link": "https://www.wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/",
-   "title": "Cyber incident disables Orlando Health network, forcing manual record keeping"
-  },
   "bbf4651a-1eec-5641-abcc-ccb7d57bf93d": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
    "incident": "1922",
    "link": "https://www.ehandel.se/dataintrang-hos-norce-ett-30-tal-e-handlare-berors",
    "title": "E-handelsplattform drabbad av dataintrång – vd:n bekräftar"
   },
-  "be1227c4-5eac-5da0-8744-0e5dffecafe6": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1915",
-   "link": "https://www.colesgroup.com.au/DownloadFile.axd?file=%2FReport%2FComNews%2F20261116%2F03161766.pdf",
-   "title": "COLES INVESTIGATING CYBER SECURITY INCIDENT"
+  "cb74488d-b786-561a-818a-06e45834dc8c": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1934",
+   "link": "https://www.watson.ch/schweiz/digital/357588854-auch-transa-gehackt-moeglicherweise-sind-kundendaten-abgeflossen",
+   "title": "Nächster Angriff: Hacker greifen auch bei Transa auf Kundendaten zu"
   },
-  "be49c83f-2848-565d-a84b-9f9920b00be0": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1914",
-   "link": "https://www.hallattorneys.com/dockets/orlando-health/01-complaint.pdf",
-   "title": "Schelmety v. Orlando Health, Inc. — Class Action Complaint"
+  "cfbb8333-be35-55cc-885c-9836865e75fb": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1930",
+   "link": "https://efe.com/espana/2026-12-21/dgt-ciberataque-ciberseguridad-trafico/",
+   "title": "La DGT interrumpe temporalmente sus servicios tras un ciberataque"
   },
-  "c6605921-9e2a-5cc6-9c42-62f562664843": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1919",
-   "link": "https://www.parlament.gv.at/dokument/XXVII/AB/17230/imfname_1621813.pdf",
-   "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17230/AB)"
+  "d06652f7-12df-5293-b229-a15c59a4f5f4": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1936",
+   "link": "https://www.facebook.com/CVUTPraha/posts/pfbid02VX7u27NiTWSNaRNoXLZE5zUoSzLa1KDcdgubcHM9pK4VUEwe5MNc95omr3a8Khxjl",
+   "title": "Stanovisko k aktuální situaci"
   },
-  "c843a026-c548-5ccc-87d0-59de89290fe8": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1919",
-   "link": "https://oe1.orf.at/programm/20250919/807463/Wenn-eine-KI-unsere-Gesichter-scannt",
-   "title": "Wenn eine KI unsere Gesichter scannt"
-  },
-  "ccd865b7-419a-5f70-81ca-44b341ac7271": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1918",
-   "link": "https://wien.orf.at/stories/3310896/",
-   "title": "Kritik an Gesichtserkennung bei Demos"
-  },
-  "d41e7fe8-4e80-5711-b502-e2eb3e8a9372": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1912",
-   "link": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-   "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools"
+  "d1a2e53d-138b-59f5-bfd8-415ce7e24e12": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1930",
+   "link": "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./",
+   "title": "Comunicado de la Dirección General de Tráfico (DGT)"
   },
   "d421fd80-0645-5643-9f7e-a8ee789c11f5": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
@@ -486,23 +468,17 @@
    "link": "https://www.allstate.com/serviceupdate",
    "title": "Protecting Allstate's Customers"
   },
-  "d68d55f1-6fe4-5e1c-8d30-670feee993d6": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1920",
-   "link": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Oficina-de-Comunicacion/Notas-de-prensa/El-TSJ-de-Canarias-multa-a-un-abogado-por-citar-hasta-48-sentencias-falsas-sugeridas-por-IA",
-   "title": "El TSJ de Canarias multa a un abogado por citar hasta 48 sentencias falsas sugeridas por IA"
+  "d83599ef-dbd2-5698-9193-e54c59ff4df4": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1936",
+   "link": "https://www.irozhlas.cz/zpravy-domov/cvut-hackersky-utok-hackeri-php-praha_2610221422_ako",
+   "title": "Hackeři zaútočili na ČVUT. Univerzita musela odstavila část svých systémů, pracuje na obnově"
   },
-  "dc4a0590-070c-56e9-90a9-9e95f8a910b7": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1911",
-   "link": "https://www.cms.gov/priorities/innovation/data-and-reports/2026/wiser-six-month-report",
-   "title": "Wasteful and Inappropriate Service Reduction (WISeR) Model Six-Month Report"
-  },
-  "df9146ab-30aa-525b-9355-63ae8b040023": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1911",
-   "link": "https://www.govinfo.gov/content/pkg/CREC-2026-07-16/html/CREC-2026-07-16-pt1-PgS4131-2.htm",
-   "title": "Medicare"
+  "e00c890c-9846-5615-b8d0-83b577ab82ea": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1935",
+   "link": "https://www.miragenews.com/hellofresh-confirms-hack-days-after-leak-claims-1800321/",
+   "title": "HelloFresh Confirms Hack Days After Leak Claims"
   },
   "e00d2c25-dacc-5d99-b498-add520cbfe39": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
@@ -510,17 +486,29 @@
    "link": "https://news.delaware.gov/2026/12/17/consumer-alert-allstate-insurance-co-service-interruptions-and-claims-assistance/",
    "title": "Consumer Alert: Allstate Insurance Co. Service Interruptions and Claims Assistance"
   },
+  "e27eb0d9-5d7d-5f81-9265-609601587db9": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1930",
+   "link": "https://www.interior.gob.es/opencms/es/detalle/articulo/La-Guardia-Civil-detiene-en-Barcelona-al-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT/",
+   "title": "La Guardia Civil detiene en Barcelona al presunto autor del ciberataque que ha afectado a los servicios de la DGT"
+  },
+  "e2d52af9-9342-5ea6-b18c-bff0d7d93816": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1930",
+   "link": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
+   "title": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT"
+  },
+  "e48e2f58-252e-532a-9bef-90d23f62a89d": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://www.parliament.scot/-/media/files/committees/session-7/social-justice-housing-and-local-government-committee/correspondence/2026/dwp-cyber-incident-social-security-scotland.pdf",
+   "title": "DWP CYBER INCIDENT"
+  },
   "e63dcf99-1fd5-5a74-b915-3e021ea68b65": {
    "date": "Wed, 30 Dec 2026 00:00:00 GMT",
    "incident": "1923",
    "link": "https://www.swissinfo.ch/ita/anche-vaudoise-vittima-degli-hacker%2c-rubati-dati-personali/92585255",
    "title": "Anche Vaudoise vittima degli hacker, rubati dati personali"
-  },
-  "e7d0631f-88bf-5fd9-b0b4-5e9f392ccdd5": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1914",
-   "link": "https://orlandoshine.com/orlando-health-reports-cyber-event-disrupting-electronic-systems-and-phone-lines/",
-   "title": "Orlando Health reports “cyber event” disrupting electronic systems and phone lines"
   },
   "e92b10a3-bef7-5d43-9b47-65053c3e8eaf": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
@@ -528,23 +516,23 @@
    "link": "https://confilegal.com/20260721-el-tsxg-fija-el-primer-estandar-judicial-sobre-el-uso-de-la-ia-por-los-abogados/",
    "title": "El TSXG fija el primer estándar judicial sobre el uso de la IA por los abogados"
   },
-  "e94277a2-ffac-5dcd-bd42-dcb5c01d85b0": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1918",
-   "link": "https://ris.bka.gv.at/Dokumente/Dsk/DSBT_20260722_2026_0_396_500_00/DSBT_20260722_2026_0_396_500_00.html",
-   "title": "Bescheid 2026-0.396.500"
+  "e97c635d-6263-501a-a9a3-2672a2b1f5b2": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1931",
+   "link": "https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberincidentDepartmentForWorkAndPensions",
+   "title": "Cyber-incident: Department for Work and Pensions"
   },
-  "ea48ed2c-cd99-51e8-ac69-513662c4614c": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1913",
-   "link": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
-   "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents"
+  "ed19b908-5476-51ea-a25a-5ea2051dd3f9": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1933",
+   "link": "https://www.mdr.de/nachrichten/sachsen/chemnitz/brand-erbisdorf-marienberg/markus-lanz-video--polizeisprecher-ermittlungen-,eine-million-euro-ki-betrug-lichtenberg-100.html",
+   "title": "Eine Million Euro verloren: Frau fällt auf KI-Betrug herein"
   },
-  "efa8888f-1001-5e66-af0c-6bc8521485dd": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1911",
-   "link": "https://www.eff.org/deeplinks/2026/09/new-records-reveal-problems-medicares-ai-prior-authorization-experiment",
-   "title": "New Records Reveal Problems with Medicare’s AI Prior Authorization Experiment"
+  "ed38d4bf-d258-58b0-96bc-dc4295cae7bd": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1934",
+   "link": "https://www.transa.ch/de/lp/information-sicherheit-kundendaten/",
+   "title": "Wichtige Information zur Sicherheit deiner Kundendaten"
   },
   "f04cda9e-af34-556e-8abc-29867291bda7": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
@@ -552,23 +540,29 @@
    "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
    "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’"
   },
+  "f2e669fd-095b-5588-9909-91b8f9a817ba": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1935",
+   "link": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf",
+   "title": "Update on a recent security incident"
+  },
   "f32292ac-5b71-5fac-960e-240cdb16fba7": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
    "incident": "1922",
    "link": "https://www.svt.se/nyheter/inrikes/foretaget-anvande-ai-for-att-stoppa-ai-baserad-cyberattack",
    "title": "Företaget använde AI – för att stoppa AI-baserad cyberattack"
   },
-  "f49337c9-e321-5ff2-b884-627c703406b3": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1919",
-   "link": "https://www.krone.at/3235486",
-   "title": "KI-Fehler: Das Tagebuch aus dem Horror-Knast"
-  },
   "f52ae179-f2ac-5bc0-9a00-6c5bf11c09ef": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
    "incident": "1923",
    "link": "https://websitedc.s3.amazonaws.com/documents/RSU_5472-25_anonimizada.pdf",
    "title": "Sentencia 2408/2026 de 26 de mayo de 2026, recurso de suplicación 5472/2025"
+  },
+  "f5454b26-68e8-5d0e-8aed-0bbecec56129": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1930",
+   "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority"
   },
   "f5a06d27-0282-56cd-b4f1-0437f32c2a5e": {
    "date": "Mon, 28 Dec 2026 00:00:00 GMT",
@@ -582,29 +576,35 @@
    "link": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
    "title": "The Allstate Corporation Form 8-K, December 15, 2026"
   },
-  "f899a4fc-acc2-5231-93d8-02566d86b1ec": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1917",
-   "link": "https://entrepriseromande.ch/web/er/w/l-arnaque-au-pr%C3%A9sident-se-perfectionne",
-   "title": "L'arnaque au président se perfectionne"
+  "fb267e93-afe4-50eb-aeba-6f5ec982c9d5": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1927",
+   "link": "https://cifraronline.com/noticias/tarjetas-robadas-agentes-ia-espana-2026",
+   "title": "Robo de más de 737.000 tarjetas con agentes de IA: España, la más afectada"
   },
-  "fb46d633-36ec-506e-a643-9510498f3b28": {
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "incident": "1915",
-   "link": "https://www.drinkstrade.com.au/news/coles-group-investigates-cybersecurity-incident/",
-   "title": "Coles Group investigates cybersecurity incident"
+  "fbbb1f58-1f9c-55a0-a1d2-4f35b8da0d9b": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1926",
+   "link": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38386/fr/informations-complementaires-suite-a-l-attaque-dont-le-credit-mutuel-arkea-a-ete-victime",
+   "title": "Informations complémentaires suite à l’attaque dont le Crédit Mutuel Arkéa a été victime"
   },
-  "fdb9f7e1-d449-5b52-9e54-0ffa1369e5a8": {
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "incident": "1918",
-   "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/10/experts-human-rights-committee-praise-austrias-efforts-identify",
-   "title": "Experts of the Human Rights Committee Praise Austria’s Efforts to Identify Victims of Trafficking, Raise Questions on Dealing with Extreme Heat and the High Proportion of Women in Part-Time Work"
+  "fbcaec0d-3914-5953-a07d-51397dfc3847": {
+   "date": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "incident": "1936",
+   "link": "https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/",
+   "title": "Šlo nejspíš o útok s využitím AI agentů. Podívejte se do zákulisí velkého kyberincidentu na ČVUT"
+  },
+  "fd989afb-d245-5b1f-ab25-17711bd638d0": {
+   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+   "incident": "1930",
+   "link": "https://www.lavanguardia.com/vida/20261230/11719542/estudiante-21-anos-conocimientos-basicos-informatica-hackeo-dgt.html",
+   "title": "¿Quién es el hacker de la DGT? Un estudiante de 21 años con nociones básicas de informática"
   }
  },
  "Epoch AI data": {
   "https://epoch.ai/benchmarks": {
    "title": "Capabilities & benchmarking",
-   "updated": "Jan. 1, 2027"
+   "updated": "Jan. 2, 2027"
   },
   "https://epoch.ai/data/ai-chip-components": {
    "title": "AI chip components",
@@ -636,7 +636,7 @@
   },
   "https://epoch.ai/data/ai-models": {
    "title": "AI models",
-   "updated": "Dec. 31, 2026"
+   "updated": "Jan. 1, 2027"
   },
   "https://epoch.ai/data/ai-research-use": {
    "title": "AI use in research",
@@ -652,11 +652,11 @@
   },
   "https://epoch.ai/data/cve": {
    "title": "Cyber vulnerabilities",
-   "updated": "Jan. 1, 2027"
+   "updated": "Jan. 2, 2027"
   },
   "https://epoch.ai/data/frontier-lab-hiring": {
    "title": "Frontier Lab Hiring",
-   "updated": "Jan. 1, 2027"
+   "updated": "Jan. 2, 2027"
   },
   "https://epoch.ai/data/gpu-clusters": {
    "title": "GPU clusters",
